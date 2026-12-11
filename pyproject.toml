@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Pyronear Dataset contains the code and libraries to generate and curate the wildfire dataset used for training the ML models."
 readme = "README.md"
 authors = [{ name = "Pyronear", email = "contact@pyronear.org" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11.5"
 dependencies = [
     "bokeh>=3.7.2",
     "datasets>=3.5.0",
