@@ -572,13 +572,13 @@ stages:
     deps:
     - path: data/raw/wildfire/data
       hash: md5
-      md5: 3875716f34635e652972fe960eed9ee7.dir
-      size: 7352163804
-      nfiles: 123762
+      md5: 3acedd2e93b6148db270eecde667406e.dir
+      size: 7920446643
+      nfiles: 132881
     - path: data/raw/wildfire/registry.json
       hash: md5
-      md5: 6d2e64c7040b9459ef115f9a91f6510c
-      size: 430078
+      md5: 6b44267f05f256973e76ca05dff2fa83
+      size: 486145
     - path: scripts/build_wf_yolo_dataset.py
       hash: md5
       md5: 975a917e3e98a137c0fbdb4d6a7b6c25
@@ -586,9 +586,9 @@ stages:
     outs:
     - path: data/processed/wildfire_yolo
       hash: md5
-      md5: 190c4200cd19dd6040f30b3f01bdaf5e.dir
-      size: 2517045924
-      nfiles: 40254
+      md5: dd289577ae7de438b9085908821ef3b8.dir
+      size: 2823610533
+      nfiles: 45060
   build_fp_yolo_dataset:
     cmd: uv run python scripts/build_fp_yolo_dataset.py --registry data/raw/fp/registry.json
       --data-dir data/raw/fp/data --wf-dataset data/processed/wildfire_yolo --embeddings-dir
@@ -607,22 +607,22 @@ stages:
       nfiles: 2
     - path: data/processed/wildfire_yolo
       hash: md5
-      md5: 190c4200cd19dd6040f30b3f01bdaf5e.dir
-      size: 2517045924
-      nfiles: 40254
+      md5: dd289577ae7de438b9085908821ef3b8.dir
+      size: 2823610533
+      nfiles: 45060
     - path: data/raw/fp/data
       hash: md5
-      md5: ba544e401a74b673e9fa05db722d9e21.dir
-      size: 12948815525
-      nfiles: 230356
+      md5: 61ebf6aa82638448fd6963f4d569ee5f.dir
+      size: 13260091555
+      nfiles: 235804
     - path: data/raw/fp/registry.json
       hash: md5
-      md5: 50f80e7bf609dff9bafa5a1aef9305ea
-      size: 1470768
+      md5: 4dd39bdcefc877c48a0eaaf4646511d6
+      size: 1507505
     - path: data/raw/pyro-annotator/recurring_objects.json
       hash: md5
-      md5: b8c3dded348815ce7ae20d62260f724c
-      size: 205550
+      md5: 0edd59088cb856c4861a51797c91131e
+      size: 264842
     - path: scripts/build_fp_yolo_dataset.py
       hash: md5
       md5: 7017e8e7f6d9d2d9e1ca981b63f25e7c
@@ -634,9 +634,9 @@ stages:
     outs:
     - path: data/processed/fp_yolo
       hash: md5
-      md5: d4d5f74e4e1e2491332d91717cb766dc.dir
-      size: 452865631
-      nfiles: 7960
+      md5: a478d0f8c0a829911faf99c0d9b69304.dir
+      size: 509812754
+      nfiles: 8958
   merge_yolo_dataset:
     cmd: uv run python scripts/merge_yolo_dataset.py --wf-dataset data/processed/wildfire_yolo
       --fp-dataset data/processed/fp_yolo --output-train-val data/processed/yolo_train_val
@@ -644,14 +644,14 @@ stages:
     deps:
     - path: data/processed/fp_yolo
       hash: md5
-      md5: d4d5f74e4e1e2491332d91717cb766dc.dir
-      size: 452865631
-      nfiles: 7960
+      md5: a478d0f8c0a829911faf99c0d9b69304.dir
+      size: 509812754
+      nfiles: 8958
     - path: data/processed/wildfire_yolo
       hash: md5
-      md5: 190c4200cd19dd6040f30b3f01bdaf5e.dir
-      size: 2517045924
-      nfiles: 40254
+      md5: dd289577ae7de438b9085908821ef3b8.dir
+      size: 2823610533
+      nfiles: 45060
     - path: scripts/merge_yolo_dataset.py
       hash: md5
       md5: b125e322a0b9f09e9940ad0f4fc2876c
@@ -659,23 +659,23 @@ stages:
     outs:
     - path: data/processed/yolo_test
       hash: md5
-      md5: 9647e023a3b9229fb09f90a13c7a0384.dir
-      size: 444138140
-      nfiles: 7849
+      md5: 968e373619c164b8f9856293702708c2.dir
+      size: 507540443
+      nfiles: 8897
     - path: data/processed/yolo_train_val
       hash: md5
-      md5: 31c0e3708401fa0ce1595d3cbf257079.dir
-      size: 2525773533
-      nfiles: 40367
+      md5: 7c84445546765b6e7ad24ab8dfb7e949.dir
+      size: 2825882962
+      nfiles: 45123
   visualize_yolo_train_val:
     cmd: uv run python scripts/visualize_dataset.py --dir-dataset data/processed/yolo_train_val
       --dir-save data/reporting/viz/yolo_train_val
     deps:
     - path: data/processed/yolo_train_val
       hash: md5
-      md5: 31c0e3708401fa0ce1595d3cbf257079.dir
-      size: 2525773533
-      nfiles: 40367
+      md5: 7c84445546765b6e7ad24ab8dfb7e949.dir
+      size: 2825882962
+      nfiles: 45123
     - path: scripts/visualize_dataset.py
       hash: md5
       md5: 63de03fbd853783380afb2588ad2e5da
@@ -683,18 +683,18 @@ stages:
     outs:
     - path: data/reporting/viz/yolo_train_val
       hash: md5
-      md5: c0fb0b4d07586d083cef2de95d07ef6a.dir
-      size: 4563644077
-      nfiles: 20183
+      md5: 3bc290bdec729e8f5ea183ffd11feafb.dir
+      size: 5103943303
+      nfiles: 22561
   visualize_yolo_test:
     cmd: uv run python scripts/visualize_dataset.py --dir-dataset data/processed/yolo_test
       --dir-save data/reporting/viz/yolo_test
     deps:
     - path: data/processed/yolo_test
       hash: md5
-      md5: 9647e023a3b9229fb09f90a13c7a0384.dir
-      size: 444138140
-      nfiles: 7849
+      md5: 968e373619c164b8f9856293702708c2.dir
+      size: 507540443
+      nfiles: 8897
     - path: scripts/visualize_dataset.py
       hash: md5
       md5: 63de03fbd853783380afb2588ad2e5da
@@ -702,9 +702,9 @@ stages:
     outs:
     - path: data/reporting/viz/yolo_test
       hash: md5
-      md5: 75a90e9dc52507cc37465f6c49fe1b4a.dir
-      size: 800360544
-      nfiles: 3924
+      md5: 534ba8b57ed4bf7e9837c941ee3a0c9b.dir
+      size: 912763322
+      nfiles: 4448
   build_sequential_dataset:
     cmd: uv run python scripts/build_sequential_dataset.py --wf-registry data/raw/wildfire/registry.json
       --wf-data-dir data/raw/wildfire/data --fp-registry data/raw/fp/registry.json
@@ -724,26 +724,26 @@ stages:
       nfiles: 2
     - path: data/raw/fp/data
       hash: md5
-      md5: ba544e401a74b673e9fa05db722d9e21.dir
-      size: 12948815525
-      nfiles: 230356
+      md5: 61ebf6aa82638448fd6963f4d569ee5f.dir
+      size: 13260091555
+      nfiles: 235804
     - path: data/raw/fp/registry.json
       hash: md5
-      md5: 50f80e7bf609dff9bafa5a1aef9305ea
-      size: 1470768
+      md5: 4dd39bdcefc877c48a0eaaf4646511d6
+      size: 1507505
     - path: data/raw/sequential_test_lock.json
       hash: md5
-      md5: 5fce7e601da187447289c90c7456daae
-      size: 48940
+      md5: d6cee2ef692314dea478ac7b3b6264cd
+      size: 50050
     - path: data/raw/wildfire/data
       hash: md5
-      md5: 3875716f34635e652972fe960eed9ee7.dir
-      size: 7352163804
-      nfiles: 123762
+      md5: 3acedd2e93b6148db270eecde667406e.dir
+      size: 7920446643
+      nfiles: 132881
     - path: data/raw/wildfire/registry.json
       hash: md5
-      md5: 6d2e64c7040b9459ef115f9a91f6510c
-      size: 430078
+      md5: 6b44267f05f256973e76ca05dff2fa83
+      size: 486145
     - path: scripts/build_sequential_dataset.py
       hash: md5
       md5: a950aad68eed89cd267fa098a062f056
@@ -763,14 +763,14 @@ stages:
     outs:
     - path: data/processed/sequential_test
       hash: md5
-      md5: 9878abd08f9a21ebcef2d12997abb4fc.dir
-      size: 2137864301
-      nfiles: 38668
+      md5: fd201587b99ddeacf7c4c1ac97aadce5.dir
+      size: 2236524549
+      nfiles: 40140
     - path: data/processed/sequential_train_val
       hash: md5
-      md5: 51828f8257076b0b0f3e95cb6b5db736.dir
-      size: 10146792132
-      nfiles: 166846
+      md5: 3886734f26c60eadc31c4f093db80ad8.dir
+      size: 10988387871
+      nfiles: 180322
   build_toy_dataset:
     cmd: uv run python scripts/build_toy_dataset.py --yolo-src data/processed/yolo_train_val
       --seq-src data/processed/sequential_train_val --yolo-output data/processed/yolo_toy
@@ -778,14 +778,14 @@ stages:
     deps:
     - path: data/processed/sequential_train_val
       hash: md5
-      md5: 51828f8257076b0b0f3e95cb6b5db736.dir
-      size: 10146792132
-      nfiles: 166846
+      md5: 3886734f26c60eadc31c4f093db80ad8.dir
+      size: 10988387871
+      nfiles: 180322
     - path: data/processed/yolo_train_val
       hash: md5
-      md5: 31c0e3708401fa0ce1595d3cbf257079.dir
-      size: 2525773533
-      nfiles: 40367
+      md5: 7c84445546765b6e7ad24ab8dfb7e949.dir
+      size: 2825882962
+      nfiles: 45123
     - path: scripts/build_toy_dataset.py
       hash: md5
       md5: f0955aea5d5e2364549d4bcd6cc116ce
@@ -793,60 +793,60 @@ stages:
     outs:
     - path: data/processed/sequential_toy
       hash: md5
-      md5: c38cab880632142c2503e900dd745ce4.dir
-      size: 508687139
-      nfiles: 8690
+      md5: 6daf286e2217fa09387ede52429529b3.dir
+      size: 566294337
+      nfiles: 8900
     - path: data/processed/yolo_toy
       hash: md5
-      md5: 412652659312d062aeba6fc322bf8c8f.dir
-      size: 125292165
-      nfiles: 2019
+      md5: 22082ca792baee0c2f9ec5b01e00d9a7.dir
+      size: 143035121
+      nfiles: 2257
   test_data_leakage:
     cmd: uv run pytest tests/test_data_leakage.py -v --junit-xml=data/reporting/leakage_results.xml
     deps:
     - path: data/processed/sequential_test
       hash: md5
-      md5: 9878abd08f9a21ebcef2d12997abb4fc.dir
-      size: 2137864301
-      nfiles: 38668
+      md5: fd201587b99ddeacf7c4c1ac97aadce5.dir
+      size: 2236524549
+      nfiles: 40140
     - path: data/processed/sequential_train_val
       hash: md5
-      md5: 51828f8257076b0b0f3e95cb6b5db736.dir
-      size: 10146792132
-      nfiles: 166846
+      md5: 3886734f26c60eadc31c4f093db80ad8.dir
+      size: 10988387871
+      nfiles: 180322
     - path: data/processed/wildfire_yolo
       hash: md5
-      md5: 190c4200cd19dd6040f30b3f01bdaf5e.dir
-      size: 2517045924
-      nfiles: 40254
+      md5: dd289577ae7de438b9085908821ef3b8.dir
+      size: 2823610533
+      nfiles: 45060
     - path: data/processed/yolo_test
       hash: md5
-      md5: 9647e023a3b9229fb09f90a13c7a0384.dir
-      size: 444138140
-      nfiles: 7849
+      md5: 968e373619c164b8f9856293702708c2.dir
+      size: 507540443
+      nfiles: 8897
     - path: data/processed/yolo_train_val
       hash: md5
-      md5: 31c0e3708401fa0ce1595d3cbf257079.dir
-      size: 2525773533
-      nfiles: 40367
+      md5: 7c84445546765b6e7ad24ab8dfb7e949.dir
+      size: 2825882962
+      nfiles: 45123
     - path: data/raw/fp
       hash: md5
-      md5: 9a0b9aba491f0fab50b978b4a713c83e.dir
-      size: 12950286293
-      nfiles: 230357
+      md5: e7e452fe07d1ce48183305698ddfe152.dir
+      size: 13261599060
+      nfiles: 235805
     - path: data/raw/pyro-annotator/recurring_objects.json
       hash: md5
-      md5: b8c3dded348815ce7ae20d62260f724c
-      size: 205550
+      md5: 0edd59088cb856c4861a51797c91131e
+      size: 264842
     - path: data/raw/sequential_test_lock.json
       hash: md5
-      md5: 5fce7e601da187447289c90c7456daae
-      size: 48940
+      md5: d6cee2ef692314dea478ac7b3b6264cd
+      size: 50050
     - path: data/raw/wildfire
       hash: md5
-      md5: 9f53526d3e7c7e89ced6d01fcf425898.dir
-      size: 7352593882
-      nfiles: 123763
+      md5: 25fca687cf358e5147ecbc3ead7a30db.dir
+      size: 7920932788
+      nfiles: 132882
     - path: src/pyro_dataset/constants.py
       hash: md5
       md5: 385dd764a3296d1936a1e98f07454b64
@@ -862,13 +862,13 @@ stages:
     deps:
     - path: data/raw/fp/data
       hash: md5
-      md5: ba544e401a74b673e9fa05db722d9e21.dir
-      size: 12948815525
-      nfiles: 230356
+      md5: 61ebf6aa82638448fd6963f4d569ee5f.dir
+      size: 13260091555
+      nfiles: 235804
     - path: data/raw/fp/registry.json
       hash: md5
-      md5: 50f80e7bf609dff9bafa5a1aef9305ea
-      size: 1470768
+      md5: 4dd39bdcefc877c48a0eaaf4646511d6
+      size: 1507505
     - path: scripts/embed_fp_for_selection.py
       hash: md5
       md5: 6169137d152188e15e6e092f83b0ed2f
@@ -894,13 +894,13 @@ stages:
     deps:
     - path: data/raw/pyro-annotator/export
       hash: md5
-      md5: 46fd2b369e7895aa3df620dd5dd23f76.dir
-      size: 5494291560
-      nfiles: 41552
+      md5: 455e86e65a57020be7e651d905249e81.dir
+      size: 6894961240
+      nfiles: 52560
     - path: data/raw/pyro-annotator/import_plan.json
       hash: md5
-      md5: 1ebea848f8db2d665f260db2ecb83209
-      size: 127882
+      md5: cbc9bc75da72cfb3649444b209114bc6
+      size: 186521
     - path: scripts/materialise_annotator_sequences.py
       hash: md5
       md5: 1006a14b5361eb77f8b22c8c17719344
@@ -916,6 +916,6 @@ stages:
     outs:
     - path: data/interim/pyro-annotator/sequences
       hash: md5
-      md5: 5a03d8b2838eb23cd420a2187f7f4acc.dir
-      size: 1333889777
-      nfiles: 19935
+      md5: f20a91ae17fa4e73769f46d3886f6263.dir
+      size: 2265025755
+      nfiles: 35237
