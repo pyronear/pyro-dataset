@@ -199,3 +199,9 @@ dvc update yolo_test.dvc
 ```
 
 ---
+
+## License
+
+The code in this repository is released under the [GNU AGPL-3.0](LICENSE) because it depends on [Ultralytics](https://github.com/ultralytics/ultralytics) (AGPL-3.0). We would prefer a permissive license and may relicense if this dependency is removed.
+
+The datasets themselves (images and annotations, e.g. [pyro-sdis](https://huggingface.co/datasets/pyronear/pyro-sdis)) are separate works with their own license, stated on their Hugging Face pages.
