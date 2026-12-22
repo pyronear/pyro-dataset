@@ -67,7 +67,12 @@
       "pyronear_french:56649",
       "pyronear_french:56758",
       "pyronear_french:56956",
-      "pyronear_french:57145"
+      "pyronear_french:57145",
+      "pyronear_french:59754",
+      "pyronear_french:60719",
+      "pyronear_french:64319",
+      "pyronear_french:65076",
+      "pyronear_french:68426"
     ],
     "split": "train"
   },
@@ -2932,7 +2937,11 @@
       "sdis-91_chateau-eau-milly-la-foret-02_0_2026-07-06T11-06-11"
     ],
     "seen_alerts": [
-      "pyronear_french:51773"
+      "pyronear_french:51773",
+      "pyronear_french:51589",
+      "pyronear_french:56359",
+      "pyronear_french:56389",
+      "pyronear_french:58638"
     ],
     "split": "train"
   },
@@ -3791,7 +3800,8 @@
       "sdis-91_chateau-eau-milly-la-foret-02_359_2026-07-28T09-18-36"
     ],
     "seen_alerts": [
-      "pyronear_french:55875"
+      "pyronear_french:55875",
+      "pyronear_french:56069"
     ],
     "split": "train"
   },
@@ -3992,7 +4002,9 @@
       0.451
     ],
     "camera": "sis-67_haguenau-02",
-    "ingested_folders": [],
+    "ingested_folders": [
+      "sis-67_haguenau-02_280_2026-08-21T16-53-53"
+    ],
     "seen_alerts": [
       "pyronear_french:56158",
       "pyronear_french:59669"
@@ -10230,5 +10242,2915 @@
       "pyronear_french:65094"
     ],
     "split": "train"
+  },
+  "ro_00559": {
+    "azimuth": 346,
+    "bbox_xyxyn": [
+      0.284,
+      0.641,
+      0.293,
+      0.661
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_346_2026-09-09T06-30-57"
+    ],
+    "seen_alerts": [
+      "pyronear_french:45591",
+      "pyronear_french:45850",
+      "pyronear_french:59415",
+      "pyronear_french:64021"
+    ],
+    "split": "val"
+  },
+  "ro_00560": {
+    "azimuth": 241,
+    "bbox_xyxyn": [
+      0.04,
+      0.882,
+      0.0945,
+      0.9345000000000001
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_241_2026-06-04T04-58-41"
+    ],
+    "seen_alerts": [
+      "pyronear_french:45751"
+    ],
+    "split": "train"
+  },
+  "ro_00561": {
+    "azimuth": 268,
+    "bbox_xyxyn": [
+      0.574,
+      0.5714999999999999,
+      0.615,
+      0.593
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_268_2026-06-04T18-44-20"
+    ],
+    "seen_alerts": [
+      "pyronear_french:45861"
+    ],
+    "split": "train"
+  },
+  "ro_00562": {
+    "azimuth": 4,
+    "bbox_xyxyn": [
+      0.614,
+      0.489,
+      0.645,
+      0.55
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_4_2026-06-07T11-20-18"
+    ],
+    "seen_alerts": [
+      "pyronear_french:46378"
+    ],
+    "split": "train"
+  },
+  "ro_00563": {
+    "azimuth": 236,
+    "bbox_xyxyn": [
+      0.908,
+      0.812,
+      0.933,
+      0.841
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_236_2026-06-09T18-23-27"
+    ],
+    "seen_alerts": [
+      "pyronear_french:46751"
+    ],
+    "split": "train"
+  },
+  "ro_00564": {
+    "azimuth": 341,
+    "bbox_xyxyn": [
+      0.964,
+      0.726,
+      0.9924999999999999,
+      0.7605
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_341_2026-06-19T09-44-16"
+    ],
+    "seen_alerts": [
+      "pyronear_french:48507"
+    ],
+    "split": "train"
+  },
+  "ro_00565": {
+    "azimuth": 336,
+    "bbox_xyxyn": [
+      0.086,
+      0.5645,
+      0.123,
+      0.617
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_336_2026-06-19T09-47-46"
+    ],
+    "seen_alerts": [
+      "pyronear_french:48508"
+    ],
+    "split": "train"
+  },
+  "ro_00566": {
+    "azimuth": 331,
+    "bbox_xyxyn": [
+      0.748,
+      0.555,
+      0.787,
+      0.633
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_331_2026-06-24T19-00-44"
+    ],
+    "seen_alerts": [
+      "pyronear_french:49334"
+    ],
+    "split": "val"
+  },
+  "ro_00567": {
+    "azimuth": 265,
+    "bbox_xyxyn": [
+      0.546,
+      0.605,
+      0.578,
+      0.63
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_265_2026-06-29T05-13-44"
+    ],
+    "seen_alerts": [
+      "pyronear_french:49894"
+    ],
+    "split": "train"
+  },
+  "ro_00568": {
+    "azimuth": 344,
+    "bbox_xyxyn": [
+      0.918,
+      0.372,
+      0.933,
+      0.397
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_344_2026-07-02T07-55-13"
+    ],
+    "seen_alerts": [
+      "pyronear_french:50725"
+    ],
+    "split": "train"
+  },
+  "ro_00569": {
+    "azimuth": 164,
+    "bbox_xyxyn": [
+      0.822,
+      0.3425,
+      0.835,
+      0.365
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_164_2026-07-02T14-33-28"
+    ],
+    "seen_alerts": [
+      "pyronear_french:50802"
+    ],
+    "split": "test"
+  },
+  "ro_00570": {
+    "azimuth": 313,
+    "bbox_xyxyn": [
+      0.31,
+      0.3685,
+      0.3195,
+      0.398
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_313_2026-07-03T08-46-42"
+    ],
+    "seen_alerts": [
+      "pyronear_french:50973"
+    ],
+    "split": "train"
+  },
+  "ro_00571": {
+    "azimuth": 266,
+    "bbox_xyxyn": [
+      0.5235000000000001,
+      0.381,
+      0.559,
+      0.4555
+    ],
+    "camera": "sdis-91_sdis-tigery-01",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-01_266_2026-07-03T15-14-39"
+    ],
+    "seen_alerts": [
+      "pyronear_french:51116"
+    ],
+    "split": "train"
+  },
+  "ro_00572": {
+    "azimuth": 343,
+    "bbox_xyxyn": [
+      0.8594999999999999,
+      0.3695,
+      0.8725,
+      0.398
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_343_2026-07-03T18-12-28"
+    ],
+    "seen_alerts": [
+      "pyronear_french:51166"
+    ],
+    "split": "train"
+  },
+  "ro_00573": {
+    "azimuth": 31,
+    "bbox_xyxyn": [
+      0.149,
+      0.382,
+      0.16,
+      0.407
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_31_2026-07-04T07-33-36"
+    ],
+    "seen_alerts": [
+      "pyronear_french:51245"
+    ],
+    "split": "train"
+  },
+  "ro_00574": {
+    "azimuth": 88,
+    "bbox_xyxyn": [
+      0.3955,
+      0.3375,
+      0.42,
+      0.363
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-04T13-27-25"
+    ],
+    "seen_alerts": [
+      "pyronear_french:51335"
+    ],
+    "split": "train"
+  },
+  "ro_00575": {
+    "azimuth": 97,
+    "bbox_xyxyn": [
+      0.573,
+      0.322,
+      0.593,
+      0.353
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_97_2026-07-04T14-51-23"
+    ],
+    "seen_alerts": [
+      "pyronear_french:51377"
+    ],
+    "split": "train"
+  },
+  "ro_00576": {
+    "azimuth": 176,
+    "bbox_xyxyn": [
+      0.184,
+      0.335,
+      0.202,
+      0.367
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_176_2026-07-05T10-25-36"
+    ],
+    "seen_alerts": [
+      "pyronear_french:51514"
+    ],
+    "split": "val"
+  },
+  "ro_00577": {
+    "azimuth": 55,
+    "bbox_xyxyn": [
+      0.577,
+      0.383,
+      0.6315,
+      0.4175
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_55_2026-07-05T12-19-04"
+    ],
+    "seen_alerts": [
+      "pyronear_french:51534"
+    ],
+    "split": "train"
+  },
+  "ro_00578": {
+    "azimuth": 327,
+    "bbox_xyxyn": [
+      0.5805,
+      0.359,
+      0.608,
+      0.4015
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_327_2026-07-07T13-14-21"
+    ],
+    "seen_alerts": [
+      "pyronear_french:52119"
+    ],
+    "split": "train"
+  },
+  "ro_00579": {
+    "azimuth": 307,
+    "bbox_xyxyn": [
+      0.16,
+      0.409,
+      0.206,
+      0.459
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_307_2026-07-07T15-14-34"
+    ],
+    "seen_alerts": [
+      "pyronear_french:52200"
+    ],
+    "split": "test"
+  },
+  "ro_00580": {
+    "azimuth": 158,
+    "bbox_xyxyn": [
+      0.164,
+      0.1615,
+      0.1915,
+      0.2105
+    ],
+    "camera": "sdis-91_sdis-tigery-01",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-01_158_2026-07-07T19-42-48"
+    ],
+    "seen_alerts": [
+      "pyronear_french:52276"
+    ],
+    "split": "train"
+  },
+  "ro_00581": {
+    "azimuth": 0,
+    "bbox_xyxyn": [
+      0.34,
+      0.381,
+      0.37,
+      0.414
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_0_2026-07-08T08-19-52"
+    ],
+    "seen_alerts": [
+      "pyronear_french:52337"
+    ],
+    "split": "train"
+  },
+  "ro_00582": {
+    "azimuth": 245,
+    "bbox_xyxyn": [
+      0.153,
+      0.387,
+      0.179,
+      0.429
+    ],
+    "camera": "sdis-91_sdis-tigery-01",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-01_245_2026-07-10T14-10-09"
+    ],
+    "seen_alerts": [
+      "pyronear_french:52853"
+    ],
+    "split": "train"
+  },
+  "ro_00583": {
+    "azimuth": 17,
+    "bbox_xyxyn": [
+      0.226,
+      0.48,
+      0.2415,
+      0.523
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_17_2026-07-11T04-06-05"
+    ],
+    "seen_alerts": [
+      "pyronear_french:52946"
+    ],
+    "split": "train"
+  },
+  "ro_00584": {
+    "azimuth": 246,
+    "bbox_xyxyn": [
+      0.14150000000000001,
+      0.3675,
+      0.20550000000000002,
+      0.432
+    ],
+    "camera": "sdis-91_sdis-tigery-01",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-01_246_2026-07-11T10-22-28"
+    ],
+    "seen_alerts": [
+      "pyronear_french:52983"
+    ],
+    "split": "train"
+  },
+  "ro_00585": {
+    "azimuth": 169,
+    "bbox_xyxyn": [
+      0.3765,
+      0.3,
+      0.4415,
+      0.3765
+    ],
+    "camera": "sdis-91_sdis-tigery-01",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-01_169_2026-07-12T15-26-37"
+    ],
+    "seen_alerts": [
+      "pyronear_french:53232"
+    ],
+    "split": "train"
+  },
+  "ro_00586": {
+    "azimuth": 64,
+    "bbox_xyxyn": [
+      0.75,
+      0.385,
+      0.784,
+      0.415
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_64_2026-07-13T06-29-41"
+    ],
+    "seen_alerts": [
+      "pyronear_french:53313"
+    ],
+    "split": "val"
+  },
+  "ro_00587": {
+    "azimuth": 154,
+    "bbox_xyxyn": [
+      0.9085000000000001,
+      0.246,
+      0.964,
+      0.325
+    ],
+    "camera": "sdis-91_sdis-tigery-01",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-01_154_2026-07-13T12-54-06"
+    ],
+    "seen_alerts": [
+      "pyronear_french:53365"
+    ],
+    "split": "train"
+  },
+  "ro_00588": {
+    "azimuth": 19,
+    "bbox_xyxyn": [
+      0.723,
+      0.387,
+      0.734,
+      0.4
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_19_2026-07-15T20-17-59"
+    ],
+    "seen_alerts": [
+      "pyronear_french:53811"
+    ],
+    "split": "train"
+  },
+  "ro_00589": {
+    "azimuth": 347,
+    "bbox_xyxyn": [
+      0.125,
+      0.384,
+      0.145,
+      0.423
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_347_2026-07-17T15-05-09"
+    ],
+    "seen_alerts": [
+      "pyronear_french:54219"
+    ],
+    "split": "test"
+  },
+  "ro_00590": {
+    "azimuth": 168,
+    "bbox_xyxyn": [
+      0.899,
+      0.339,
+      0.916,
+      0.3655
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_168_2026-07-17T15-43-36"
+    ],
+    "seen_alerts": [
+      "pyronear_french:54234"
+    ],
+    "split": "train"
+  },
+  "ro_00591": {
+    "azimuth": 17,
+    "bbox_xyxyn": [
+      0.641,
+      0.349,
+      0.673,
+      0.405
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_17_2026-08-25T08-58-15"
+    ],
+    "seen_alerts": [
+      "pyronear_french:54400",
+      "pyronear_french:60338"
+    ],
+    "split": "train"
+  },
+  "ro_00592": {
+    "azimuth": 344,
+    "bbox_xyxyn": [
+      0.868,
+      0.297,
+      0.916,
+      0.396
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_344_2026-07-22T17-35-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:55057"
+    ],
+    "split": "train"
+  },
+  "ro_00593": {
+    "azimuth": 13,
+    "bbox_xyxyn": [
+      0.9205000000000001,
+      0.3875,
+      0.962,
+      0.438
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_13_2026-07-22T17-56-47"
+    ],
+    "seen_alerts": [
+      "pyronear_french:55062"
+    ],
+    "split": "train"
+  },
+  "ro_00594": {
+    "azimuth": 328,
+    "bbox_xyxyn": [
+      0.5745,
+      0.3645,
+      0.6014999999999999,
+      0.397
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_328_2026-07-24T18-17-09"
+    ],
+    "seen_alerts": [
+      "pyronear_french:55418"
+    ],
+    "split": "train"
+  },
+  "ro_00595": {
+    "azimuth": 27,
+    "bbox_xyxyn": [
+      0.4,
+      0.464,
+      0.416,
+      0.485
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_27_2026-07-26T19-18-08"
+    ],
+    "seen_alerts": [
+      "pyronear_french:55625"
+    ],
+    "split": "train"
+  },
+  "ro_00596": {
+    "azimuth": 209,
+    "bbox_xyxyn": [
+      0.838,
+      0.34,
+      0.848,
+      0.364
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_209_2026-07-27T12-04-25"
+    ],
+    "seen_alerts": [
+      "pyronear_french:55710"
+    ],
+    "split": "test"
+  },
+  "ro_00597": {
+    "azimuth": 336,
+    "bbox_xyxyn": [
+      0.8835,
+      0.615,
+      0.906,
+      0.6385000000000001
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_336_2026-07-27T18-22-35"
+    ],
+    "seen_alerts": [
+      "pyronear_french:55779"
+    ],
+    "split": "train"
+  },
+  "ro_00598": {
+    "azimuth": 346,
+    "bbox_xyxyn": [
+      0.0905,
+      0.4135,
+      0.124,
+      0.4435
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_346_2026-07-30T10-26-37"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56264"
+    ],
+    "split": "train"
+  },
+  "ro_00599": {
+    "azimuth": 257,
+    "bbox_xyxyn": [
+      0.3565,
+      0.6225,
+      0.3885,
+      0.665
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_257_2026-07-30T15-20-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56306"
+    ],
+    "split": "val"
+  },
+  "ro_00600": {
+    "azimuth": 351,
+    "bbox_xyxyn": [
+      0.196,
+      0.389,
+      0.208,
+      0.413
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_351_2026-07-31T11-27-34"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56361"
+    ],
+    "split": "train"
+  },
+  "ro_00601": {
+    "azimuth": 186,
+    "bbox_xyxyn": [
+      0.414,
+      0.362,
+      0.457,
+      0.398
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_186_2026-07-31T12-31-37"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56379"
+    ],
+    "split": "train"
+  },
+  "ro_00602": {
+    "azimuth": 348,
+    "bbox_xyxyn": [
+      0.891,
+      0.372,
+      0.902,
+      0.397
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_348_2026-07-31T15-48-52"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56396"
+    ],
+    "split": "train"
+  },
+  "ro_00603": {
+    "azimuth": 216,
+    "bbox_xyxyn": [
+      0.543,
+      0.533,
+      0.636,
+      0.6395
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_216_2026-08-02T11-59-02"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56588"
+    ],
+    "split": "train"
+  },
+  "ro_00604": {
+    "azimuth": 185,
+    "bbox_xyxyn": [
+      0.396,
+      0.353,
+      0.424,
+      0.388
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_185_2026-09-07T20-03-59"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56632",
+      "pyronear_french:63777",
+      "pyronear_french:63970",
+      "pyronear_french:63979",
+      "pyronear_french:64711",
+      "pyronear_french:67251"
+    ],
+    "split": "train"
+  },
+  "ro_00605": {
+    "azimuth": 162,
+    "bbox_xyxyn": [
+      0.778,
+      0.397,
+      0.8045,
+      0.419
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_162_2026-09-26T04-20-58"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56633",
+      "pyronear_french:63546",
+      "pyronear_french:65336",
+      "pyronear_french:67757",
+      "pyronear_french:69068",
+      "pyronear_french:69308"
+    ],
+    "split": "train"
+  },
+  "ro_00606": {
+    "azimuth": 192,
+    "bbox_xyxyn": [
+      0.53,
+      0.355,
+      0.547,
+      0.373
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_192_2026-09-19T21-11-27"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56635",
+      "pyronear_french:63775",
+      "pyronear_french:64712",
+      "pyronear_french:66143",
+      "pyronear_french:67252"
+    ],
+    "split": "test"
+  },
+  "ro_00607": {
+    "azimuth": 75,
+    "bbox_xyxyn": [
+      0.948,
+      0.357,
+      0.974,
+      0.378
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_75_2026-08-04T09-46-10"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56823"
+    ],
+    "split": "train"
+  },
+  "ro_00608": {
+    "azimuth": 73,
+    "bbox_xyxyn": [
+      0.124,
+      0.374,
+      0.146,
+      0.395
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_73_2026-08-04T09-47-40"
+    ],
+    "seen_alerts": [
+      "pyronear_french:56824"
+    ],
+    "split": "train"
+  },
+  "ro_00609": {
+    "azimuth": 253,
+    "bbox_xyxyn": [
+      0.8654999999999999,
+      0.619,
+      0.886,
+      0.6645000000000001
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_253_2026-09-14T06-47-08"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57236",
+      "pyronear_french:58342",
+      "pyronear_french:65589",
+      "pyronear_french:69252",
+      "pyronear_french:69469"
+    ],
+    "split": "val"
+  },
+  "ro_00610": {
+    "azimuth": 141,
+    "bbox_xyxyn": [
+      0.665,
+      0.159,
+      0.685,
+      0.187
+    ],
+    "camera": "sdis-91_sdis-tigery-01",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-01_141_2026-08-06T13-31-28"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57237"
+    ],
+    "split": "train"
+  },
+  "ro_00611": {
+    "azimuth": 353,
+    "bbox_xyxyn": [
+      0.237,
+      0.3855,
+      0.2485,
+      0.405
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_353_2026-08-06T13-49-12"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57244"
+    ],
+    "split": "train"
+  },
+  "ro_00612": {
+    "azimuth": 168,
+    "bbox_xyxyn": [
+      0.447,
+      0.409,
+      0.463,
+      0.471
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_168_2026-08-06T13-58-40"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57247"
+    ],
+    "split": "train"
+  },
+  "ro_00613": {
+    "azimuth": 357,
+    "bbox_xyxyn": [
+      0.3165,
+      0.3705,
+      0.333,
+      0.402
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_357_2026-08-07T08-18-29"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57380"
+    ],
+    "split": "train"
+  },
+  "ro_00614": {
+    "azimuth": 358,
+    "bbox_xyxyn": [
+      0.3045,
+      0.3615,
+      0.331,
+      0.4
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_358_2026-08-07T13-08-40"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57445"
+    ],
+    "split": "train"
+  },
+  "ro_00615": {
+    "azimuth": 264,
+    "bbox_xyxyn": [
+      0.8385,
+      0.5175000000000001,
+      0.864,
+      0.5645
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_264_2026-08-08T15-06-29"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57621"
+    ],
+    "split": "train"
+  },
+  "ro_00616": {
+    "azimuth": 356,
+    "bbox_xyxyn": [
+      0.29,
+      0.375,
+      0.304,
+      0.4
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_356_2026-08-08T16-50-38"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57641"
+    ],
+    "split": "test"
+  },
+  "ro_00617": {
+    "azimuth": 250,
+    "bbox_xyxyn": [
+      0.2,
+      0.648,
+      0.251,
+      0.682
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_250_2026-08-10T07-04-47"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57776"
+    ],
+    "split": "train"
+  },
+  "ro_00618": {
+    "azimuth": 19,
+    "bbox_xyxyn": [
+      0.231,
+      0.478,
+      0.262,
+      0.5225
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_19_2026-08-11T04-54-24"
+    ],
+    "seen_alerts": [
+      "pyronear_french:57861",
+      "pyronear_french:61912",
+      "pyronear_french:63370"
+    ],
+    "split": "train"
+  },
+  "ro_00619": {
+    "azimuth": 246,
+    "bbox_xyxyn": [
+      0.7244999999999999,
+      0.336,
+      0.735,
+      0.366
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_246_2026-08-12T15-17-37"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58028"
+    ],
+    "split": "val"
+  },
+  "ro_00620": {
+    "azimuth": 230,
+    "bbox_xyxyn": [
+      0.243,
+      0.516,
+      0.254,
+      0.532
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_230_2026-08-12T15-50-52"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58032"
+    ],
+    "split": "train"
+  },
+  "ro_00621": {
+    "azimuth": 336,
+    "bbox_xyxyn": [
+      0.732,
+      0.386,
+      0.7424999999999999,
+      0.4045
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_336_2026-08-13T18-03-33"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58212"
+    ],
+    "split": "train"
+  },
+  "ro_00622": {
+    "azimuth": 358,
+    "bbox_xyxyn": [
+      0.3135,
+      0.3815,
+      0.348,
+      0.415
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_358_2026-08-14T08-49-48"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58283"
+    ],
+    "split": "train"
+  },
+  "ro_00623": {
+    "azimuth": 221,
+    "bbox_xyxyn": [
+      0.593,
+      0.414,
+      0.603,
+      0.469
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_221_2026-08-14T15-52-45"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58348"
+    ],
+    "split": "train"
+  },
+  "ro_00624": {
+    "azimuth": 248,
+    "bbox_xyxyn": [
+      0.569,
+      0.503,
+      0.587,
+      0.531
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_248_2026-08-14T19-14-52"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58398"
+    ],
+    "split": "train"
+  },
+  "ro_00625": {
+    "azimuth": 69,
+    "bbox_xyxyn": [
+      0.154,
+      0.33,
+      0.241,
+      0.47
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_69_2026-08-15T06-42-29"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58423"
+    ],
+    "split": "train"
+  },
+  "ro_00626": {
+    "azimuth": 192,
+    "bbox_xyxyn": [
+      0.338,
+      0.44,
+      0.411,
+      0.536
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_192_2026-08-17T12-37-57"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58683"
+    ],
+    "split": "val"
+  },
+  "ro_00627": {
+    "azimuth": 59,
+    "bbox_xyxyn": [
+      0.62,
+      0.387,
+      0.643,
+      0.419
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_59_2026-08-19T07-03-29"
+    ],
+    "seen_alerts": [
+      "pyronear_french:58955"
+    ],
+    "split": "train"
+  },
+  "ro_00628": {
+    "azimuth": 252,
+    "bbox_xyxyn": [
+      0.2785,
+      0.643,
+      0.3005,
+      0.681
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_252_2026-08-19T13-06-29"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59022"
+    ],
+    "split": "train"
+  },
+  "ro_00629": {
+    "azimuth": 7,
+    "bbox_xyxyn": [
+      0.516,
+      0.346,
+      0.599,
+      0.41
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_7_2026-08-19T14-43-29"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59035"
+    ],
+    "split": "test"
+  },
+  "ro_00630": {
+    "azimuth": 106,
+    "bbox_xyxyn": [
+      0.74,
+      0.384,
+      0.758,
+      0.399
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_106_2026-08-20T04-38-24"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59127"
+    ],
+    "split": "train"
+  },
+  "ro_00631": {
+    "azimuth": 142,
+    "bbox_xyxyn": [
+      0.311,
+      0.454,
+      0.336,
+      0.467
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_142_2026-08-20T06-03-07"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59165"
+    ],
+    "split": "train"
+  },
+  "ro_00632": {
+    "azimuth": 276,
+    "bbox_xyxyn": [
+      0.725,
+      0.631,
+      0.743,
+      0.668
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_276_2026-08-21T05-11-35"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59414"
+    ],
+    "split": "train"
+  },
+  "ro_00633": {
+    "azimuth": 151,
+    "bbox_xyxyn": [
+      0.914,
+      0.446,
+      0.92,
+      0.459
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_151_2026-08-21T08-39-51"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59507"
+    ],
+    "split": "train"
+  },
+  "ro_00634": {
+    "azimuth": 13,
+    "bbox_xyxyn": [
+      0.248,
+      0.469,
+      0.257,
+      0.485
+    ],
+    "camera": "sdis-91_epinay-sous-senart-01",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-01_13_2026-08-21T13-53-40"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59604"
+    ],
+    "split": "train"
+  },
+  "ro_00635": {
+    "azimuth": 274,
+    "bbox_xyxyn": [
+      0.052,
+      0.435,
+      0.066,
+      0.453
+    ],
+    "camera": "sdis-91_epinay-sous-senart-01",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-01_274_2026-08-21T18-35-03"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59724"
+    ],
+    "split": "train"
+  },
+  "ro_00636": {
+    "azimuth": 297,
+    "bbox_xyxyn": [
+      0.1,
+      0.555,
+      0.138,
+      0.595
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_297_2026-08-22T06-34-10"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59797"
+    ],
+    "split": "test"
+  },
+  "ro_00637": {
+    "azimuth": 199,
+    "bbox_xyxyn": [
+      0.226,
+      0.538,
+      0.27549999999999997,
+      0.581
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_199_2026-08-22T06-34-39"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59798"
+    ],
+    "split": "train"
+  },
+  "ro_00638": {
+    "azimuth": 338,
+    "bbox_xyxyn": [
+      0.15,
+      0.502,
+      0.162,
+      0.519
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_338_2026-08-22T07-32-38"
+    ],
+    "seen_alerts": [
+      "pyronear_french:59815"
+    ],
+    "split": "train"
+  },
+  "ro_00639": {
+    "azimuth": 302,
+    "bbox_xyxyn": [
+      0.281,
+      0.4475,
+      0.305,
+      0.508
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_302_2026-08-22T19-01-34"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60013"
+    ],
+    "split": "val"
+  },
+  "ro_00640": {
+    "azimuth": 104,
+    "bbox_xyxyn": [
+      0.557,
+      0.54,
+      0.5654999999999999,
+      0.559
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_104_2026-08-23T05-58-02"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60036"
+    ],
+    "split": "train"
+  },
+  "ro_00641": {
+    "azimuth": 328,
+    "bbox_xyxyn": [
+      0.1115,
+      0.447,
+      0.134,
+      0.471
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_328_2026-08-24T19-17-37"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60251"
+    ],
+    "split": "train"
+  },
+  "ro_00642": {
+    "azimuth": 187,
+    "bbox_xyxyn": [
+      0.4345,
+      0.339,
+      0.445,
+      0.361
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_187_2026-08-25T16-16-39"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60452"
+    ],
+    "split": "train"
+  },
+  "ro_00643": {
+    "azimuth": 175,
+    "bbox_xyxyn": [
+      0.932,
+      0.454,
+      0.9484999999999999,
+      0.481
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_175_2026-08-25T17-08-29"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60470"
+    ],
+    "split": "train"
+  },
+  "ro_00644": {
+    "azimuth": 103,
+    "bbox_xyxyn": [
+      0.552,
+      0.533,
+      0.561,
+      0.5545
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_103_2026-08-26T05-57-24"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60552"
+    ],
+    "split": "train"
+  },
+  "ro_00645": {
+    "azimuth": 294,
+    "bbox_xyxyn": [
+      0.586,
+      0.476,
+      0.619,
+      0.518
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_294_2026-08-26T07-40-17"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60566"
+    ],
+    "split": "train"
+  },
+  "ro_00646": {
+    "azimuth": 263,
+    "bbox_xyxyn": [
+      0.8545,
+      0.48,
+      0.864,
+      0.5005
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_263_2026-08-26T15-48-33"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60665"
+    ],
+    "split": "val"
+  },
+  "ro_00647": {
+    "azimuth": 70,
+    "bbox_xyxyn": [
+      0.05,
+      0.386,
+      0.078,
+      0.442
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_70_2026-08-27T15-35-43"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60858"
+    ],
+    "split": "train"
+  },
+  "ro_00648": {
+    "azimuth": 152,
+    "bbox_xyxyn": [
+      0.5195000000000001,
+      0.4785,
+      0.536,
+      0.499
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_152_2026-08-27T15-47-45"
+    ],
+    "seen_alerts": [
+      "pyronear_french:60862"
+    ],
+    "split": "train"
+  },
+  "ro_00649": {
+    "azimuth": 83,
+    "bbox_xyxyn": [
+      0.2975,
+      0.3505,
+      0.311,
+      0.367
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_83_2026-08-28T08-27-19"
+    ],
+    "seen_alerts": [
+      "pyronear_french:61084"
+    ],
+    "split": "test"
+  },
+  "ro_00650": {
+    "azimuth": 153,
+    "bbox_xyxyn": [
+      0.451,
+      0.447,
+      0.523,
+      0.48
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_153_2026-08-28T15-20-26"
+    ],
+    "seen_alerts": [
+      "pyronear_french:61227"
+    ],
+    "split": "train"
+  },
+  "ro_00651": {
+    "azimuth": 2,
+    "bbox_xyxyn": [
+      0.422,
+      0.372,
+      0.44,
+      0.399
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_2_2026-08-30T13-19-49"
+    ],
+    "seen_alerts": [
+      "pyronear_french:61578"
+    ],
+    "split": "train"
+  },
+  "ro_00652": {
+    "azimuth": 257,
+    "bbox_xyxyn": [
+      0.351,
+      0.698,
+      0.362,
+      0.719
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_257_2026-08-30T17-14-49"
+    ],
+    "seen_alerts": [
+      "pyronear_french:61635"
+    ],
+    "split": "train"
+  },
+  "ro_00653": {
+    "azimuth": 258,
+    "bbox_xyxyn": [
+      0.367,
+      0.7135,
+      0.378,
+      0.732
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_258_2026-08-31T17-09-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:61864"
+    ],
+    "split": "train"
+  },
+  "ro_00654": {
+    "azimuth": 16,
+    "bbox_xyxyn": [
+      0.631,
+      0.36,
+      0.6575,
+      0.393
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_16_2026-09-02T06-51-07"
+    ],
+    "seen_alerts": [
+      "pyronear_french:62284"
+    ],
+    "split": "train"
+  },
+  "ro_00655": {
+    "azimuth": 350,
+    "bbox_xyxyn": [
+      0.646,
+      0.4115,
+      0.6635,
+      0.4555
+    ],
+    "camera": "sdis-91_epinay-sous-senart-01",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-01_350_2026-09-02T11-36-08"
+    ],
+    "seen_alerts": [
+      "pyronear_french:62359"
+    ],
+    "split": "train"
+  },
+  "ro_00656": {
+    "azimuth": 50,
+    "bbox_xyxyn": [
+      0.92,
+      0.437,
+      0.939,
+      0.476
+    ],
+    "camera": "sdis-91_epinay-sous-senart-01",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-01_50_2026-09-02T16-11-30"
+    ],
+    "seen_alerts": [
+      "pyronear_french:62417"
+    ],
+    "split": "val"
+  },
+  "ro_00657": {
+    "azimuth": 320,
+    "bbox_xyxyn": [
+      0.076,
+      0.419,
+      0.106,
+      0.456
+    ],
+    "camera": "sdis-91_epinay-sous-senart-01",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-01_320_2026-09-02T18-52-27"
+    ],
+    "seen_alerts": [
+      "pyronear_french:62464"
+    ],
+    "split": "train"
+  },
+  "ro_00658": {
+    "azimuth": 106,
+    "bbox_xyxyn": [
+      0.884,
+      0.39,
+      0.909,
+      0.433
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_106_2026-09-03T05-37-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:62522"
+    ],
+    "split": "train"
+  },
+  "ro_00659": {
+    "azimuth": 340,
+    "bbox_xyxyn": [
+      0.811,
+      0.389,
+      0.817,
+      0.399
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-02",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-02_340_2026-09-04T06-51-01"
+    ],
+    "seen_alerts": [
+      "pyronear_french:62828"
+    ],
+    "split": "test"
+  },
+  "ro_00660": {
+    "azimuth": 100,
+    "bbox_xyxyn": [
+      0.772,
+      0.454,
+      0.785,
+      0.469
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_100_2026-09-04T07-39-10"
+    ],
+    "seen_alerts": [
+      "pyronear_french:62840"
+    ],
+    "split": "train"
+  },
+  "ro_00661": {
+    "azimuth": 154,
+    "bbox_xyxyn": [
+      0.962,
+      0.419,
+      0.985,
+      0.445
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_154_2026-09-04T17-47-05"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63031"
+    ],
+    "split": "train"
+  },
+  "ro_00662": {
+    "azimuth": 7,
+    "bbox_xyxyn": [
+      0.686,
+      0.52,
+      0.705,
+      0.55
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_7_2026-09-05T10-26-40"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63191"
+    ],
+    "split": "train"
+  },
+  "ro_00663": {
+    "azimuth": 126,
+    "bbox_xyxyn": [
+      0.43,
+      0.352,
+      0.463,
+      0.508
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_126_2026-09-05T14-15-25"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63269"
+    ],
+    "split": "train"
+  },
+  "ro_00664": {
+    "azimuth": 192,
+    "bbox_xyxyn": [
+      0.484,
+      0.347,
+      0.513,
+      0.378
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_192_2026-09-07T02-34-08"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63572"
+    ],
+    "split": "train"
+  },
+  "ro_00665": {
+    "azimuth": 165,
+    "bbox_xyxyn": [
+      0.022,
+      0.3985,
+      0.0655,
+      0.439
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_165_2026-09-15T03-36-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63578",
+      "pyronear_french:65552",
+      "pyronear_french:65898",
+      "pyronear_french:68740"
+    ],
+    "split": "train"
+  },
+  "ro_00666": {
+    "azimuth": 120,
+    "bbox_xyxyn": [
+      0.0,
+      0.442,
+      0.044,
+      0.506
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_120_2026-09-25T04-04-54"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63579",
+      "pyronear_french:65899",
+      "pyronear_french:68743"
+    ],
+    "split": "test"
+  },
+  "ro_00667": {
+    "azimuth": 161,
+    "bbox_xyxyn": [
+      0.756,
+      0.388,
+      0.811,
+      0.427
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_161_2026-09-12T03-49-20"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63773",
+      "pyronear_french:63967",
+      "pyronear_french:63993",
+      "pyronear_french:64271",
+      "pyronear_french:64697",
+      "pyronear_french:65029",
+      "pyronear_french:65033",
+      "pyronear_french:65548",
+      "pyronear_french:65890",
+      "pyronear_french:66141",
+      "pyronear_french:66792",
+      "pyronear_french:67249",
+      "pyronear_french:69504",
+      "pyronear_french:69591",
+      "pyronear_french:70005",
+      "pyronear_french:70033"
+    ],
+    "split": "train"
+  },
+  "ro_00668": {
+    "azimuth": 108,
+    "bbox_xyxyn": [
+      0.62,
+      0.578,
+      0.63,
+      0.594
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_108_2026-09-08T05-56-02"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63819"
+    ],
+    "split": "train"
+  },
+  "ro_00669": {
+    "azimuth": 151,
+    "bbox_xyxyn": [
+      0.9145000000000001,
+      0.504,
+      0.9195,
+      0.517
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_151_2026-09-08T07-26-38"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63834"
+    ],
+    "split": "val"
+  },
+  "ro_00670": {
+    "azimuth": 226,
+    "bbox_xyxyn": [
+      0.729,
+      0.874,
+      0.768,
+      0.945
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_226_2026-09-08T10-45-53"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63871"
+    ],
+    "split": "train"
+  },
+  "ro_00671": {
+    "azimuth": 222,
+    "bbox_xyxyn": [
+      0.61,
+      0.489,
+      0.616,
+      0.4985
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_222_2026-09-08T18-45-47"
+    ],
+    "seen_alerts": [
+      "pyronear_french:63957"
+    ],
+    "split": "train"
+  },
+  "ro_00672": {
+    "azimuth": 105,
+    "bbox_xyxyn": [
+      0.87,
+      0.47,
+      0.888,
+      0.495
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_105_2026-09-09T07-13-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64037"
+    ],
+    "split": "train"
+  },
+  "ro_00673": {
+    "azimuth": 346,
+    "bbox_xyxyn": [
+      0.295,
+      0.635,
+      0.303,
+      0.655
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_346_2026-09-09T08-42-51"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64080"
+    ],
+    "split": "train"
+  },
+  "ro_00674": {
+    "azimuth": 281,
+    "bbox_xyxyn": [
+      0.3285,
+      0.52,
+      0.334,
+      0.53
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_281_2026-09-09T14-16-49"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64170"
+    ],
+    "split": "train"
+  },
+  "ro_00675": {
+    "azimuth": 274,
+    "bbox_xyxyn": [
+      0.195,
+      0.547,
+      0.201,
+      0.561
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_274_2026-09-09T16-34-10"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64212"
+    ],
+    "split": "train"
+  },
+  "ro_00676": {
+    "azimuth": 150,
+    "bbox_xyxyn": [
+      0.078,
+      0.52,
+      0.083,
+      0.532
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_150_2026-09-10T06-45-31"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64363",
+      "pyronear_french:65386"
+    ],
+    "split": "val"
+  },
+  "ro_00677": {
+    "azimuth": 352,
+    "bbox_xyxyn": [
+      0.5505,
+      0.43,
+      0.566,
+      0.451
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_352_2026-09-10T07-02-02"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64374"
+    ],
+    "split": "train"
+  },
+  "ro_00678": {
+    "azimuth": 166,
+    "bbox_xyxyn": [
+      0.369,
+      0.518,
+      0.375,
+      0.529
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_166_2026-09-11T05-50-04"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64738"
+    ],
+    "split": "train"
+  },
+  "ro_00679": {
+    "azimuth": 208,
+    "bbox_xyxyn": [
+      0.347,
+      0.495,
+      0.354,
+      0.508
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_208_2026-09-11T07-09-58"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64779",
+      "pyronear_french:68494"
+    ],
+    "split": "test"
+  },
+  "ro_00680": {
+    "azimuth": 132,
+    "bbox_xyxyn": [
+      0.1815,
+      0.5075000000000001,
+      0.201,
+      0.541
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_132_2026-09-11T07-40-52"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64785"
+    ],
+    "split": "train"
+  },
+  "ro_00681": {
+    "azimuth": 290,
+    "bbox_xyxyn": [
+      0.8835,
+      0.6955,
+      0.9955,
+      0.7865
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_290_2026-09-11T07-51-26"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64792"
+    ],
+    "split": "train"
+  },
+  "ro_00682": {
+    "azimuth": 289,
+    "bbox_xyxyn": [
+      0.0,
+      0.6984999999999999,
+      0.0645,
+      0.7705
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_289_2026-09-11T07-52-26"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64793"
+    ],
+    "split": "train"
+  },
+  "ro_00683": {
+    "azimuth": 120,
+    "bbox_xyxyn": [
+      0.327,
+      0.536,
+      0.36,
+      0.557
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_120_2026-09-11T08-34-08"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64815"
+    ],
+    "split": "train"
+  },
+  "ro_00684": {
+    "azimuth": 348,
+    "bbox_xyxyn": [
+      0.266,
+      0.482,
+      0.344,
+      0.535
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_348_2026-09-11T12-16-32"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64894"
+    ],
+    "split": "train"
+  },
+  "ro_00685": {
+    "azimuth": 135,
+    "bbox_xyxyn": [
+      0.611,
+      0.484,
+      0.625,
+      0.5115000000000001
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_135_2026-09-11T16-13-15"
+    ],
+    "seen_alerts": [
+      "pyronear_french:64965"
+    ],
+    "split": "train"
+  },
+  "ro_00686": {
+    "azimuth": 175,
+    "bbox_xyxyn": [
+      0.2065,
+      0.349,
+      0.2365,
+      0.383
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_175_2026-09-11T19-12-20"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65028",
+      "pyronear_french:66795"
+    ],
+    "split": "test"
+  },
+  "ro_00687": {
+    "azimuth": 173,
+    "bbox_xyxyn": [
+      0.176,
+      0.321,
+      0.2095,
+      0.373
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_173_2026-09-12T07-33-51"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65097"
+    ],
+    "split": "train"
+  },
+  "ro_00688": {
+    "azimuth": 352,
+    "bbox_xyxyn": [
+      0.5609999999999999,
+      0.413,
+      0.582,
+      0.4485
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_352_2026-09-12T12-55-35"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65199"
+    ],
+    "split": "train"
+  },
+  "ro_00689": {
+    "azimuth": 15,
+    "bbox_xyxyn": [
+      0.979,
+      0.412,
+      0.992,
+      0.438
+    ],
+    "camera": "sdis-91_sdis-tigery-02",
+    "ingested_folders": [
+      "sdis-91_sdis-tigery-02_15_2026-09-12T16-28-47"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65284"
+    ],
+    "split": "val"
+  },
+  "ro_00690": {
+    "azimuth": 229,
+    "bbox_xyxyn": [
+      0.4115,
+      0.357,
+      0.4375,
+      0.39
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_229_2026-09-30T03-01-47"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65338",
+      "pyronear_french:68738",
+      "pyronear_french:70031"
+    ],
+    "split": "train"
+  },
+  "ro_00691": {
+    "azimuth": 8,
+    "bbox_xyxyn": [
+      0.697,
+      0.527,
+      0.712,
+      0.551
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_8_2026-09-13T13-16-42"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65450"
+    ],
+    "split": "train"
+  },
+  "ro_00692": {
+    "azimuth": 346,
+    "bbox_xyxyn": [
+      0.283,
+      0.513,
+      0.296,
+      0.533
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_346_2026-09-14T10-37-20"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65686"
+    ],
+    "split": "train"
+  },
+  "ro_00693": {
+    "azimuth": 248,
+    "bbox_xyxyn": [
+      0.563,
+      0.5465,
+      0.6025,
+      0.584
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_248_2026-09-14T15-35-57"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65818"
+    ],
+    "split": "train"
+  },
+  "ro_00694": {
+    "azimuth": 166,
+    "bbox_xyxyn": [
+      0.851,
+      0.397,
+      0.882,
+      0.426
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_166_2026-09-15T03-37-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65897",
+      "pyronear_french:68739"
+    ],
+    "split": "train"
+  },
+  "ro_00695": {
+    "azimuth": 151,
+    "bbox_xyxyn": [
+      0.917,
+      0.501,
+      0.922,
+      0.513
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_151_2026-09-15T07-36-28"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65965"
+    ],
+    "split": "train"
+  },
+  "ro_00696": {
+    "azimuth": 347,
+    "bbox_xyxyn": [
+      0.305,
+      0.509,
+      0.3305,
+      0.537
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_347_2026-09-15T08-38-20"
+    ],
+    "seen_alerts": [
+      "pyronear_french:65988"
+    ],
+    "split": "test"
+  },
+  "ro_00697": {
+    "azimuth": 249,
+    "bbox_xyxyn": [
+      0.2105,
+      0.6585000000000001,
+      0.235,
+      0.699
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_249_2026-09-15T09-51-48"
+    ],
+    "seen_alerts": [
+      "pyronear_french:66014"
+    ],
+    "split": "train"
+  },
+  "ro_00698": {
+    "azimuth": 348,
+    "bbox_xyxyn": [
+      0.338,
+      0.511,
+      0.351,
+      0.538
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_348_2026-09-25T09-55-17"
+    ],
+    "seen_alerts": [
+      "pyronear_french:66073",
+      "pyronear_french:68879",
+      "pyronear_french:68922"
+    ],
+    "split": "train"
+  },
+  "ro_00699": {
+    "azimuth": 258,
+    "bbox_xyxyn": [
+      0.361,
+      0.67,
+      0.404,
+      0.739
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_258_2026-09-17T13-44-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:66705"
+    ],
+    "split": "val"
+  },
+  "ro_00700": {
+    "azimuth": 4,
+    "bbox_xyxyn": [
+      0.6505000000000001,
+      0.519,
+      0.6655,
+      0.546
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_4_2026-09-19T11-47-07"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67159"
+    ],
+    "split": "train"
+  },
+  "ro_00701": {
+    "azimuth": 246,
+    "bbox_xyxyn": [
+      0.1575,
+      0.654,
+      0.177,
+      0.684
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_246_2026-09-21T09-16-39"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67553"
+    ],
+    "split": "train"
+  },
+  "ro_00702": {
+    "azimuth": 326,
+    "bbox_xyxyn": [
+      0.643,
+      0.503,
+      0.728,
+      0.63
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_326_2026-09-21T09-50-38"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67588"
+    ],
+    "split": "train"
+  },
+  "ro_00703": {
+    "azimuth": 297,
+    "bbox_xyxyn": [
+      0.1545,
+      0.642,
+      0.1765,
+      0.666
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_297_2026-09-21T13-36-03"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67662"
+    ],
+    "split": "train"
+  },
+  "ro_00704": {
+    "azimuth": 350,
+    "bbox_xyxyn": [
+      0.329,
+      0.776,
+      0.395,
+      0.839
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_350_2026-09-21T14-10-32"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67673"
+    ],
+    "split": "train"
+  },
+  "ro_00705": {
+    "azimuth": 267,
+    "bbox_xyxyn": [
+      0.539,
+      0.6984999999999999,
+      0.5545,
+      0.721
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_267_2026-09-21T16-34-07"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67715"
+    ],
+    "split": "train"
+  },
+  "ro_00706": {
+    "azimuth": 108,
+    "bbox_xyxyn": [
+      0.6475,
+      0.57,
+      0.666,
+      0.588
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_108_2026-09-22T07-58-07"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67849"
+    ],
+    "split": "test"
+  },
+  "ro_00707": {
+    "azimuth": 4,
+    "bbox_xyxyn": [
+      0.617,
+      0.5165,
+      0.6335,
+      0.541
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_4_2026-09-22T11-25-33"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67926"
+    ],
+    "split": "train"
+  },
+  "ro_00708": {
+    "azimuth": 226,
+    "bbox_xyxyn": [
+      0.727,
+      0.721,
+      0.776,
+      0.785
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_226_2026-09-22T12-16-34"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67943"
+    ],
+    "split": "train"
+  },
+  "ro_00709": {
+    "azimuth": 194,
+    "bbox_xyxyn": [
+      0.442,
+      0.509,
+      0.458,
+      0.531
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_194_2026-09-22T13-33-11"
+    ],
+    "seen_alerts": [
+      "pyronear_french:67976"
+    ],
+    "split": "val"
+  },
+  "ro_00710": {
+    "azimuth": 80,
+    "bbox_xyxyn": [
+      0.394,
+      0.4385,
+      0.428,
+      0.4845
+    ],
+    "camera": "sdis-91_epinay-sous-senart-02",
+    "ingested_folders": [
+      "sdis-91_epinay-sous-senart-02_80_2026-09-23T07-24-34"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68120"
+    ],
+    "split": "train"
+  },
+  "ro_00711": {
+    "azimuth": 301,
+    "bbox_xyxyn": [
+      0.238,
+      0.594,
+      0.261,
+      0.6255
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_301_2026-09-23T12-05-15"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68223"
+    ],
+    "split": "train"
+  },
+  "ro_00712": {
+    "azimuth": 205,
+    "bbox_xyxyn": [
+      0.3435,
+      0.621,
+      0.374,
+      0.6455
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_205_2026-09-23T13-31-17"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68263"
+    ],
+    "split": "train"
+  },
+  "ro_00713": {
+    "azimuth": 261,
+    "bbox_xyxyn": [
+      0.756,
+      0.544,
+      0.783,
+      0.59
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_261_2026-09-23T15-20-28"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68318"
+    ],
+    "split": "train"
+  },
+  "ro_00714": {
+    "azimuth": 202,
+    "bbox_xyxyn": [
+      0.285,
+      0.612,
+      0.3025,
+      0.631
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_202_2026-09-24T07-49-28"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68450"
+    ],
+    "split": "train"
+  },
+  "ro_00715": {
+    "azimuth": 240,
+    "bbox_xyxyn": [
+      0.036,
+      0.645,
+      0.05,
+      0.664
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_240_2026-09-24T13-00-53"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68595"
+    ],
+    "split": "train"
+  },
+  "ro_00716": {
+    "azimuth": 349,
+    "bbox_xyxyn": [
+      0.3245,
+      0.58,
+      0.349,
+      0.6255
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_349_2026-09-24T13-26-54"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68608"
+    ],
+    "split": "test"
+  },
+  "ro_00717": {
+    "azimuth": 351,
+    "bbox_xyxyn": [
+      0.354,
+      0.5734999999999999,
+      0.381,
+      0.627
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_351_2026-09-24T14-19-21"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68636"
+    ],
+    "split": "train"
+  },
+  "ro_00718": {
+    "azimuth": 190,
+    "bbox_xyxyn": [
+      0.486,
+      0.3535,
+      0.5105,
+      0.3755
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_190_2026-09-25T03-58-55"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68742"
+    ],
+    "split": "train"
+  },
+  "ro_00719": {
+    "azimuth": 238,
+    "bbox_xyxyn": [
+      0.0,
+      0.738,
+      0.035,
+      0.7875000000000001
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_238_2026-09-25T14-09-10"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68961"
+    ],
+    "split": "val"
+  },
+  "ro_00720": {
+    "azimuth": 251,
+    "bbox_xyxyn": [
+      0.624,
+      0.538,
+      0.638,
+      0.557
+    ],
+    "camera": "sdis-91_videlles-03",
+    "ingested_folders": [
+      "sdis-91_videlles-03_251_2026-09-25T14-33-52"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68969"
+    ],
+    "split": "train"
+  },
+  "ro_00721": {
+    "azimuth": 239,
+    "bbox_xyxyn": [
+      0.9175,
+      0.7204999999999999,
+      0.988,
+      0.7925
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_239_2026-09-25T14-34-38"
+    ],
+    "seen_alerts": [
+      "pyronear_french:68970"
+    ],
+    "split": "train"
+  },
+  "ro_00722": {
+    "azimuth": 162,
+    "bbox_xyxyn": [
+      0.76,
+      0.389,
+      0.819,
+      0.422
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_162_2026-09-27T04-00-23"
+    ],
+    "seen_alerts": [
+      "pyronear_french:69323",
+      "pyronear_french:69808",
+      "pyronear_french:70239"
+    ],
+    "split": "train"
+  },
+  "ro_00723": {
+    "azimuth": 352,
+    "bbox_xyxyn": [
+      0.389,
+      0.552,
+      0.417,
+      0.601
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_352_2026-09-28T07-47-09"
+    ],
+    "seen_alerts": [
+      "pyronear_french:69638"
+    ],
+    "split": "train"
+  },
+  "ro_00724": {
+    "azimuth": 350,
+    "bbox_xyxyn": [
+      0.3645,
+      0.5774999999999999,
+      0.388,
+      0.603
+    ],
+    "camera": "sdis-12_pouncho-agast-02",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-02_350_2026-09-29T11-22-10"
+    ],
+    "seen_alerts": [
+      "pyronear_french:69898"
+    ],
+    "split": "train"
+  },
+  "ro_00725": {
+    "azimuth": 310,
+    "bbox_xyxyn": [
+      0.38,
+      0.7175,
+      0.438,
+      0.803
+    ],
+    "camera": "sdis-12_pouncho-agast-01",
+    "ingested_folders": [
+      "sdis-12_pouncho-agast-01_310_2026-09-29T13-39-35"
+    ],
+    "seen_alerts": [
+      "pyronear_french:69925"
+    ],
+    "split": "train"
+  },
+  "ro_00726": {
+    "azimuth": 162,
+    "bbox_xyxyn": [
+      0.002,
+      0.445,
+      0.048,
+      0.503
+    ],
+    "camera": "sdis-91_chateau-eau-milly-la-foret-01",
+    "ingested_folders": [
+      "sdis-91_chateau-eau-milly-la-foret-01_162_2026-09-30T04-15-27"
+    ],
+    "seen_alerts": [
+      "pyronear_french:70036"
+    ],
+    "split": "test"
   }
 }

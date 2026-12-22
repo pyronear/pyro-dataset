@@ -254,17 +254,412 @@
     "recurring_object": "ro_00050",
     "split": "train"
   },
+  "sdis-12_pouncho-agast-01_199_2026-08-22T06-34-39": {
+    "kind": "fp",
+    "recurring_object": "ro_00637",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_202_2026-09-24T07-49-28": {
+    "kind": "fp",
+    "recurring_object": "ro_00714",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_205_2026-09-23T13-31-17": {
+    "kind": "fp",
+    "recurring_object": "ro_00712",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_211_2026-07-05T17-29-12": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-01_216_2026-08-02T11-59-02": {
+    "kind": "fp",
+    "recurring_object": "ro_00603",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_221_2026-07-22T14-52-32": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-01_226_2026-09-08T10-45-53": {
+    "kind": "fp",
+    "recurring_object": "ro_00670",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_226_2026-09-22T12-16-34": {
+    "kind": "fp",
+    "recurring_object": "ro_00708",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_230_2026-08-21T15-44-47": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-01_236_2026-06-09T18-23-27": {
+    "kind": "fp",
+    "recurring_object": "ro_00563",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_238_2026-09-25T14-09-10": {
+    "kind": "fp",
+    "recurring_object": "ro_00719",
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-01_239_2026-09-25T14-34-38": {
+    "kind": "fp",
+    "recurring_object": "ro_00721",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_240_2026-09-24T13-00-53": {
+    "kind": "fp",
+    "recurring_object": "ro_00715",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_241_2026-06-04T04-58-41": {
+    "kind": "fp",
+    "recurring_object": "ro_00560",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_245_2026-09-25T15-09-08": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-01_246_2026-09-21T09-16-39": {
+    "kind": "fp",
+    "recurring_object": "ro_00701",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_249_2026-09-15T09-51-48": {
+    "kind": "fp",
+    "recurring_object": "ro_00697",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_250_2026-08-10T07-04-47": {
+    "kind": "fp",
+    "recurring_object": "ro_00617",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_252_2026-08-19T13-06-29": {
+    "kind": "fp",
+    "recurring_object": "ro_00628",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_257_2026-07-30T15-20-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00599",
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-01_257_2026-08-30T17-14-49": {
+    "kind": "fp",
+    "recurring_object": "ro_00652",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_258_2026-08-31T17-09-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00653",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_258_2026-09-17T13-44-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00699",
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-01_265_2026-06-29T05-13-44": {
+    "kind": "fp",
+    "recurring_object": "ro_00567",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_267_2026-06-07T13-35-48": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_267_2026-09-21T16-34-07": {
+    "kind": "fp",
+    "recurring_object": "ro_00705",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_268_2026-06-04T18-44-20": {
+    "kind": "fp",
+    "recurring_object": "ro_00561",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_273_2026-06-15T18-35-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-01_275_2026-06-22T08-33-34": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_276_2026-06-17T19-40-50": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_276_2026-08-21T05-11-35": {
+    "kind": "fp",
+    "recurring_object": "ro_00632",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_277_2026-06-22T09-10-33": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-01_279_2026-07-22T17-26-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_284_2026-09-14T08-50-54": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_288_2026-09-20T07-42-51": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_289_2026-09-11T07-52-26": {
+    "kind": "fp",
+    "recurring_object": "ro_00682",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_290_2026-09-11T07-51-26": {
+    "kind": "fp",
+    "recurring_object": "ro_00681",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_297_2026-08-22T06-34-10": {
+    "kind": "fp",
+    "recurring_object": "ro_00636",
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-01_297_2026-09-21T13-36-03": {
+    "kind": "fp",
+    "recurring_object": "ro_00703",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_301_2026-09-23T12-05-15": {
+    "kind": "fp",
+    "recurring_object": "ro_00711",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_302_2026-08-22T19-01-34": {
+    "kind": "fp",
+    "recurring_object": "ro_00639",
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-01_308_2026-09-23T08-00-13": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_310_2026-07-22T16-55-14": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_310_2026-09-29T13-39-35": {
+    "kind": "fp",
+    "recurring_object": "ro_00725",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_311_2026-09-16T15-32-54": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_326_2026-09-21T09-50-38": {
+    "kind": "fp",
+    "recurring_object": "ro_00702",
+    "split": "train"
+  },
   "sdis-12_pouncho-agast-01_330_2026-07-07T15-36-38": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "test"
+  },
+  "sdis-12_pouncho-agast-01_331_2026-06-24T19-00-44": {
+    "kind": "fp",
+    "recurring_object": "ro_00566",
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-01_336_2026-07-27T18-22-35": {
+    "kind": "fp",
+    "recurring_object": "ro_00597",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-01_339_2026-09-04T09-32-42": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-01_341_2026-06-19T09-44-16": {
+    "kind": "fp",
+    "recurring_object": "ro_00564",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_103_2026-08-26T05-57-24": {
+    "kind": "fp",
+    "recurring_object": "ro_00644",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_104_2026-08-23T05-58-02": {
+    "kind": "fp",
+    "recurring_object": "ro_00640",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_108_2026-09-08T05-56-02": {
+    "kind": "fp",
+    "recurring_object": "ro_00668",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_108_2026-09-22T07-58-07": {
+    "kind": "fp",
+    "recurring_object": "ro_00706",
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-02_22_2026-08-06T16-11-05": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
   },
   "sdis-12_pouncho-agast-02_22_2026-08-06T18-48-06": {
     "kind": "fp",
     "recurring_object": "ro_00098",
     "split": "train"
   },
+  "sdis-12_pouncho-agast-02_334_2026-09-04T09-31-13": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_336_2026-06-19T09-47-46": {
+    "kind": "fp",
+    "recurring_object": "ro_00565",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_338_2026-08-22T07-32-38": {
+    "kind": "fp",
+    "recurring_object": "ro_00638",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_344_2026-06-24T10-25-44": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-02_346_2026-09-09T06-30-57": {
+    "kind": "fp",
+    "recurring_object": "ro_00559",
+    "split": "val"
+  },
+  "sdis-12_pouncho-agast-02_346_2026-09-09T08-42-51": {
+    "kind": "fp",
+    "recurring_object": "ro_00673",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_346_2026-09-14T10-37-20": {
+    "kind": "fp",
+    "recurring_object": "ro_00692",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_347_2026-09-15T08-38-20": {
+    "kind": "fp",
+    "recurring_object": "ro_00696",
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-02_348_2026-09-11T12-16-32": {
+    "kind": "fp",
+    "recurring_object": "ro_00684",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_348_2026-09-25T09-55-17": {
+    "kind": "fp",
+    "recurring_object": "ro_00698",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_349_2026-09-24T13-26-54": {
+    "kind": "fp",
+    "recurring_object": "ro_00716",
+    "split": "test"
+  },
+  "sdis-12_pouncho-agast-02_350_2026-09-21T14-10-32": {
+    "kind": "fp",
+    "recurring_object": "ro_00704",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_350_2026-09-29T11-22-10": {
+    "kind": "fp",
+    "recurring_object": "ro_00724",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_351_2026-09-24T14-19-21": {
+    "kind": "fp",
+    "recurring_object": "ro_00717",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_352_2026-09-23T12-15-14": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_352_2026-09-28T07-47-09": {
+    "kind": "fp",
+    "recurring_object": "ro_00723",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_4_2026-06-07T11-20-18": {
+    "kind": "fp",
+    "recurring_object": "ro_00562",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_4_2026-09-19T11-47-07": {
+    "kind": "fp",
+    "recurring_object": "ro_00700",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_4_2026-09-22T11-25-33": {
+    "kind": "fp",
+    "recurring_object": "ro_00707",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_60_2026-07-06T15-24-45": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-12_pouncho-agast-02_79_2026-07-24T14-07-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_7_2026-09-05T10-26-40": {
+    "kind": "fp",
+    "recurring_object": "ro_00662",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_8_2026-08-09T11-21-42": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_8_2026-09-13T13-16-42": {
+    "kind": "fp",
+    "recurring_object": "ro_00691",
+    "split": "train"
+  },
+  "sdis-12_pouncho-agast-02_94_2026-08-29T08-04-02": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
@@ -1644,6 +2039,16 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_120_2026-09-25T04-04-54": {
+    "kind": "fp",
+    "recurring_object": "ro_00666",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_122_2026-08-07T10-18-48": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-01_126_2026-07-05T11-36-46": {
     "kind": "fp",
     "recurring_object": "ro_00047",
@@ -1664,6 +2069,16 @@
     "recurring_object": null,
     "split": "val"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_132_2026-07-07T13-10-23": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_138_2026-07-12T15-27-30": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
   "sdis-91_chateau-eau-milly-la-foret-01_141_2026-07-02T05-22-24": {
     "kind": "fp",
     "recurring_object": "ro_00005",
@@ -1674,14 +2089,69 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_144_2026-07-01T16-25-39": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_146_2026-08-06T12-24-27": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_149_2026-07-04T13-58-51": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_152_2026-07-10T14-13-51": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-01_155_2026-07-07T15-38-40": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_161_2026-09-12T03-49-20": {
+    "kind": "fp",
+    "recurring_object": "ro_00667",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_162_2026-09-26T04-20-58": {
+    "kind": "fp",
+    "recurring_object": "ro_00605",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_162_2026-09-27T04-00-23": {
+    "kind": "fp",
+    "recurring_object": "ro_00722",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_162_2026-09-30T04-15-27": {
+    "kind": "fp",
+    "recurring_object": "ro_00726",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_164_2026-07-02T14-33-28": {
+    "kind": "fp",
+    "recurring_object": "ro_00569",
+    "split": "test"
+  },
   "sdis-91_chateau-eau-milly-la-foret-01_165_2026-07-03T11-38-49": {
     "kind": "fp",
     "recurring_object": "ro_00119",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_165_2026-09-15T03-36-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00665",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_166_2026-09-15T03-37-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00694",
     "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-01_167_2026-07-27T09-07-43": {
@@ -1689,19 +2159,139 @@
     "recurring_object": "ro_00176",
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_168_2026-07-17T15-43-36": {
+    "kind": "fp",
+    "recurring_object": "ro_00590",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_173_2026-07-13T13-00-46": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_173_2026-09-12T07-33-51": {
+    "kind": "fp",
+    "recurring_object": "ro_00687",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_174_2026-09-10T06-17-38": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_175_2026-09-11T19-12-20": {
+    "kind": "fp",
+    "recurring_object": "ro_00686",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_176_2026-07-05T10-25-36": {
+    "kind": "fp",
+    "recurring_object": "ro_00576",
+    "split": "val"
+  },
   "sdis-91_chateau-eau-milly-la-foret-01_177_2026-07-07T16-28-38": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_178_2026-07-06T15-30-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_182_2026-07-07T08-59-02": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_183_2026-07-29T13-35-46": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-01_185_2026-07-28T11-38-19": {
     "kind": "fp",
     "recurring_object": "ro_00090",
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_185_2026-09-07T20-03-59": {
+    "kind": "fp",
+    "recurring_object": "ro_00604",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_186_2026-07-31T12-31-37": {
+    "kind": "fp",
+    "recurring_object": "ro_00601",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_187_2026-08-25T16-16-39": {
+    "kind": "fp",
+    "recurring_object": "ro_00642",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_188_2026-07-07T09-56-04": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_190_2026-09-25T03-58-55": {
+    "kind": "fp",
+    "recurring_object": "ro_00718",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_192_2026-09-07T02-34-08": {
+    "kind": "fp",
+    "recurring_object": "ro_00664",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_192_2026-09-19T21-11-27": {
+    "kind": "fp",
+    "recurring_object": "ro_00606",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_208_2026-07-09T14-54-17": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_209_2026-07-27T12-04-25": {
+    "kind": "fp",
+    "recurring_object": "ro_00596",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_212_2026-07-10T10-15-35": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_212_2026-07-23T14-09-51": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
   "sdis-91_chateau-eau-milly-la-foret-01_215_2026-07-05T13-20-36": {
     "kind": "wildfire",
     "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_215_2026-07-23T14-09-24": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_216_2026-07-07T12-37-53": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_217_2026-07-07T12-39-19": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_229_2026-09-30T03-01-47": {
+    "kind": "fp",
+    "recurring_object": "ro_00690",
     "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-01_231_2026-07-22T16-58-41": {
@@ -1715,6 +2305,11 @@
     "split": "val"
   },
   "sdis-91_chateau-eau-milly-la-foret-01_236_2026-07-07T13-53-32": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_237_2026-07-02T14-09-53": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
@@ -1734,6 +2329,16 @@
     "recurring_object": "ro_00048",
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_246_2026-08-12T15-17-37": {
+    "kind": "fp",
+    "recurring_object": "ro_00619",
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_248_2026-07-04T11-54-16": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-01_248_2026-07-05T18-43-18": {
     "kind": "fp",
     "recurring_object": "ro_00017",
@@ -1744,9 +2349,29 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-01_253_2026-09-14T06-47-08": {
+    "kind": "fp",
+    "recurring_object": "ro_00609",
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_257_2026-07-10T11-00-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-01_257_2026-09-12T16-22-17": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_0_2026-07-06T11-06-11": {
     "kind": "fp",
     "recurring_object": "ro_00132",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_0_2026-07-08T08-19-52": {
+    "kind": "fp",
+    "recurring_object": "ro_00581",
     "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_0_2026-07-28T12-44-39": {
@@ -1754,19 +2379,204 @@
     "recurring_object": "ro_00187",
     "split": "val"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_100_2026-07-22T05-54-30": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_100_2026-07-29T16-54-23": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_101_2026-07-13T16-33-18": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_101_2026-08-14T15-39-02": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_102_2026-07-13T11-25-58": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_103_2026-07-19T18-03-42": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_104_2026-07-15T10-08-13": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_104_2026-07-17T10-51-25": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_104_2026-07-25T10-53-50": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_105_2026-07-13T04-07-32": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_105_2026-07-16T10-05-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_106_2026-08-20T04-38-24": {
+    "kind": "fp",
+    "recurring_object": "ro_00630",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_108_2026-07-09T12-04-40": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_108_2026-07-29T09-51-59": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_10_2026-07-06T14-14-57": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_113_2026-07-02T11-15-53": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_114_2026-07-15T15-09-50": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_115_2026-07-15T10-46-41": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_116_2026-07-06T13-41-05": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_16_2026-07-05T12-58-37": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_16_2026-09-02T06-51-07": {
+    "kind": "fp",
+    "recurring_object": "ro_00654",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_17_2026-08-25T08-58-15": {
+    "kind": "fp",
+    "recurring_object": "ro_00591",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_19_2026-07-15T20-17-59": {
+    "kind": "fp",
+    "recurring_object": "ro_00588",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_24_2026-08-12T14-46-40": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_26_2026-08-12T14-46-20": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_2_2026-08-30T13-19-49": {
+    "kind": "fp",
+    "recurring_object": "ro_00651",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_307_2026-07-07T15-14-34": {
+    "kind": "fp",
+    "recurring_object": "ro_00579",
+    "split": "test"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_310_2026-07-10T12-38-44": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_312_2026-07-25T07-56-05": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_313_2026-07-03T08-46-42": {
+    "kind": "fp",
+    "recurring_object": "ro_00570",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_317_2026-07-03T15-10-47": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_31_2026-07-04T07-33-36": {
+    "kind": "fp",
+    "recurring_object": "ro_00573",
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_31_2026-07-10T16-47-35": {
     "kind": "wildfire",
     "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_31_2026-07-12T12-35-46": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_31_2026-08-27T09-42-43": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_31_2026-09-05T13-25-07": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_325_2026-07-04T10-28-42": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_327_2026-07-07T13-14-21": {
+    "kind": "fp",
+    "recurring_object": "ro_00578",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_327_2026-07-07T14-54-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_328_2026-07-24T18-17-09": {
+    "kind": "fp",
+    "recurring_object": "ro_00594",
     "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_328_2026-08-06T18-35-55": {
@@ -1779,9 +2589,59 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_329_2026-08-14T11-13-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_32_2026-09-05T13-24-55": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_330_2026-07-11T11-43-07": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_336_2026-08-13T18-03-33": {
+    "kind": "fp",
+    "recurring_object": "ro_00621",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_33_2026-07-04T07-34-34": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_340_2026-09-04T06-51-01": {
+    "kind": "fp",
+    "recurring_object": "ro_00659",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_342_2026-08-26T15-35-09": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_343_2026-07-03T18-12-28": {
+    "kind": "fp",
+    "recurring_object": "ro_00572",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_344_2026-07-02T07-55-13": {
+    "kind": "fp",
+    "recurring_object": "ro_00568",
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_344_2026-07-02T07-55-24": {
     "kind": "fp",
     "recurring_object": "ro_00108",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_344_2026-07-11T15-34-35": {
+    "kind": "wildfire",
+    "recurring_object": null,
     "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_344_2026-07-11T15-35-05": {
@@ -1789,14 +2649,84 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_344_2026-07-22T17-35-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00592",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_346_2026-07-30T10-26-37": {
+    "kind": "fp",
+    "recurring_object": "ro_00598",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_347_2026-07-04T09-41-11": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_347_2026-07-17T15-05-09": {
+    "kind": "fp",
+    "recurring_object": "ro_00589",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_348_2026-07-31T15-48-52": {
+    "kind": "fp",
+    "recurring_object": "ro_00602",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_351_2026-07-31T11-27-34": {
+    "kind": "fp",
+    "recurring_object": "ro_00600",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_353_2026-08-06T13-49-12": {
+    "kind": "fp",
+    "recurring_object": "ro_00611",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_356_2026-07-07T12-42-26": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_356_2026-08-08T16-50-38": {
+    "kind": "fp",
+    "recurring_object": "ro_00616",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_357_2026-08-07T08-18-29": {
+    "kind": "fp",
+    "recurring_object": "ro_00613",
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_358_2026-07-04T12-11-15": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_358_2026-08-07T13-08-40": {
+    "kind": "fp",
+    "recurring_object": "ro_00614",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_358_2026-08-14T08-49-48": {
+    "kind": "fp",
+    "recurring_object": "ro_00622",
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_359_2026-07-28T09-18-36": {
     "kind": "fp",
     "recurring_object": "ro_00183",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_38_2026-07-08T11-10-13": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_38_2026-07-25T10-45-49": {
+    "kind": "wildfire",
+    "recurring_object": null,
     "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_42_2026-07-16T14-56-46": {
@@ -1809,25 +2739,100 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_45_2026-07-07T12-17-30": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_45_2026-07-10T08-11-28": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_45_2026-08-05T11-18-25": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_48_2026-07-11T14-33-57": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_49_2026-07-02T12-59-26": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_49_2026-07-12T18-31-35": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_4_2026-07-28T14-39-50": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "val"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_54_2026-07-04T05-44-17": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_54_2026-07-07T13-58-00": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_54_2026-08-08T05-01-46": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_55_2026-07-03T07-38-47": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_55_2026-07-05T12-19-04": {
+    "kind": "fp",
+    "recurring_object": "ro_00577",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_55_2026-07-07T15-44-44": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_58_2026-07-07T12-58-30": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_59_2026-07-16T10-24-50": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_59_2026-08-19T07-03-29": {
+    "kind": "fp",
+    "recurring_object": "ro_00627",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_60_2026-08-06T14-37-47": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_61_2026-07-16T09-46-17": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_64_2026-07-13T06-29-41": {
+    "kind": "fp",
+    "recurring_object": "ro_00586",
+    "split": "val"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_66_2026-07-09T17-25-06": {
     "kind": "fp",
@@ -1849,10 +2854,165 @@
     "recurring_object": "ro_00152",
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_6_2026-08-22T13-05-26": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_70_2026-08-27T15-35-43": {
+    "kind": "fp",
+    "recurring_object": "ro_00647",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_72_2026-07-10T16-55-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_73_2026-07-08T10-57-58": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_73_2026-07-08T14-10-40": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_73_2026-07-10T10-10-09": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_73_2026-08-04T09-47-40": {
+    "kind": "fp",
+    "recurring_object": "ro_00608",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_74_2026-07-08T18-26-56": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_74_2026-07-10T16-54-33": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_75_2026-07-03T14-12-43": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_75_2026-07-08T10-58-27": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_75_2026-07-08T12-24-11": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_75_2026-07-17T06-37-16": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_75_2026-08-04T09-46-10": {
+    "kind": "fp",
+    "recurring_object": "ro_00607",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_76_2026-07-08T18-35-56": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_78_2026-07-13T14-29-01": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_7_2026-08-19T14-43-29": {
+    "kind": "fp",
+    "recurring_object": "ro_00629",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_81_2026-08-06T15-03-08": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_82_2026-07-07T16-12-42": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_83_2026-08-06T17-49-37": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_83_2026-08-28T08-27-19": {
+    "kind": "fp",
+    "recurring_object": "ro_00649",
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_86_2026-07-14T12-50-03": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_86_2026-07-15T11-12-50": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_86_2026-07-30T07-12-26": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_87_2026-07-15T04-05-27": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_87_2026-07-15T06-44-20": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_87_2026-07-16T17-42-27": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-04T13-27-25": {
+    "kind": "fp",
+    "recurring_object": "ro_00574",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-05T15-57-57": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-13T12-38-48": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-13T20-12-58": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-14T04-43-45": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_88_2026-08-04T15-03-46": {
     "kind": "fp",
@@ -1874,9 +3034,64 @@
     "recurring_object": "ro_00127",
     "split": "val"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_91_2026-07-15T08-30-39": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_91_2026-07-16T14-45-16": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_93_2026-07-20T12-39-18": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_95_2026-07-28T13-07-11": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_96_2026-07-17T07-17-09": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_96_2026-07-19T09-06-04": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_chateau-eau-milly-la-foret-02_96_2026-07-27T14-39-58": {
     "kind": "fp",
     "recurring_object": "ro_00179",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_97_2026-07-04T14-51-23": {
+    "kind": "fp",
+    "recurring_object": "ro_00575",
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_97_2026-07-14T11-20-12": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_98_2026-07-16T06-06-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_98_2026-07-16T19-05-58": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_98_2026-07-18T08-49-17": {
+    "kind": "wildfire",
+    "recurring_object": null,
     "split": "train"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_98_2026-07-21T16-47-18": {
@@ -1884,9 +3099,264 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_chateau-eau-milly-la-foret-02_98_2026-08-01T14-35-58": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_99_2026-07-14T04-06-43": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_99_2026-07-16T12-11-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_chateau-eau-milly-la-foret-02_9_2026-08-14T16-40-46": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_epinay-sous-senart-01_13_2026-08-21T13-53-40": {
+    "kind": "fp",
+    "recurring_object": "ro_00634",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-01_260_2026-09-04T16-12-51": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-01_274_2026-08-21T18-35-03": {
+    "kind": "fp",
+    "recurring_object": "ro_00635",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-01_284_2026-09-01T07-58-34": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_epinay-sous-senart-01_31_2026-09-01T08-59-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-01_320_2026-09-02T18-52-27": {
+    "kind": "fp",
+    "recurring_object": "ro_00657",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-01_350_2026-09-02T11-36-08": {
+    "kind": "fp",
+    "recurring_object": "ro_00655",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-01_40_2026-08-22T07-45-11": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-01_50_2026-09-02T16-11-30": {
+    "kind": "fp",
+    "recurring_object": "ro_00656",
+    "split": "val"
+  },
+  "sdis-91_epinay-sous-senart-01_8_2026-08-22T08-37-43": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_epinay-sous-senart-02_100_2026-08-18T18-06-34": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_100_2026-09-04T07-39-10": {
+    "kind": "fp",
+    "recurring_object": "ro_00660",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_105_2026-09-09T07-13-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00672",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_105_2026-09-11T16-34-56": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_106_2026-09-03T05-37-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00658",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_108_2026-08-06T14-37-47": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_110_2026-08-06T14-41-18": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_112_2026-09-10T10-28-23": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_114_2026-09-25T08-49-08": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_120_2026-09-11T08-34-08": {
+    "kind": "fp",
+    "recurring_object": "ro_00683",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_125_2026-08-21T07-50-40": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_epinay-sous-senart-02_126_2026-09-05T14-15-25": {
+    "kind": "fp",
+    "recurring_object": "ro_00663",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_127_2026-09-26T11-35-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_135_2026-09-11T16-13-15": {
+    "kind": "fp",
+    "recurring_object": "ro_00685",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_137_2026-08-09T13-20-27": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_138_2026-09-24T09-33-59": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_epinay-sous-senart-02_144_2026-08-06T15-02-25": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_146_2026-09-05T13-25-11": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_146_2026-09-24T15-40-52": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_150_2026-09-10T06-45-31": {
+    "kind": "fp",
+    "recurring_object": "ro_00676",
+    "split": "val"
+  },
+  "sdis-91_epinay-sous-senart-02_151_2026-08-21T08-39-51": {
+    "kind": "fp",
+    "recurring_object": "ro_00633",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_151_2026-09-08T07-26-38": {
+    "kind": "fp",
+    "recurring_object": "ro_00669",
+    "split": "val"
+  },
+  "sdis-91_epinay-sous-senart-02_151_2026-09-15T07-36-28": {
+    "kind": "fp",
+    "recurring_object": "ro_00695",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_154_2026-09-04T17-47-05": {
+    "kind": "fp",
+    "recurring_object": "ro_00661",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_156_2026-08-22T10-20-31": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_158_2026-08-12T14-33-57": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_162_2026-08-16T14-38-35": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_166_2026-09-11T05-50-04": {
+    "kind": "fp",
+    "recurring_object": "ro_00678",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_168_2026-08-06T13-58-40": {
+    "kind": "fp",
+    "recurring_object": "ro_00612",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_182_2026-08-14T17-06-05": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
   "sdis-91_epinay-sous-senart-02_183_2026-08-06T14-15-22": {
     "kind": "wildfire",
     "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_185_2026-08-14T14-25-10": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_193_2026-08-10T12-28-09": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_194_2026-08-10T12-33-07": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_epinay-sous-senart-02_205_2026-08-14T16-33-13": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_208_2026-09-11T07-09-58": {
+    "kind": "fp",
+    "recurring_object": "ro_00679",
+    "split": "test"
+  },
+  "sdis-91_epinay-sous-senart-02_221_2026-08-14T15-52-45": {
+    "kind": "fp",
+    "recurring_object": "ro_00623",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_222_2026-09-08T18-45-47": {
+    "kind": "fp",
+    "recurring_object": "ro_00671",
     "split": "train"
   },
   "sdis-91_epinay-sous-senart-02_227_2026-08-06T15-15-50": {
@@ -1894,14 +3364,209 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_epinay-sous-senart-02_227_2026-08-13T10-48-09": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_238_2026-09-19T16-44-05": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_241_2026-09-12T11-45-22": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_242_2026-09-01T17-36-44": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_242_2026-09-14T17-39-09": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_69_2026-08-15T06-42-29": {
+    "kind": "fp",
+    "recurring_object": "ro_00625",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_72_2026-09-07T15-16-58": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_epinay-sous-senart-02_72_2026-09-18T05-52-56": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_72_2026-09-24T09-54-00": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_78_2026-09-20T07-50-41": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_epinay-sous-senart-02_78_2026-09-29T07-16-33": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_80_2026-09-23T07-24-34": {
+    "kind": "fp",
+    "recurring_object": "ro_00710",
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_81_2026-09-01T07-51-35": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_89_2026-09-01T08-24-16": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_90_2026-09-02T07-35-16": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_epinay-sous-senart-02_94_2026-09-03T14-06-38": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_115_2026-07-08T11-27-33": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_141_2026-08-06T13-31-28": {
+    "kind": "fp",
+    "recurring_object": "ro_00610",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_154_2026-07-13T12-54-06": {
+    "kind": "fp",
+    "recurring_object": "ro_00587",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_158_2026-07-07T19-42-48": {
+    "kind": "fp",
+    "recurring_object": "ro_00580",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_169_2026-07-12T15-26-37": {
+    "kind": "fp",
+    "recurring_object": "ro_00585",
+    "split": "train"
+  },
   "sdis-91_sdis-tigery-01_170_2026-07-04T16-27-56": {
     "kind": "fp",
     "recurring_object": "ro_00043",
     "split": "train"
   },
+  "sdis-91_sdis-tigery-01_170_2026-07-12T16-20-38": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_sdis-tigery-01_182_2026-08-14T14-30-12": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_212_2026-08-11T13-13-34": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_220_2026-08-22T13-05-59": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_sdis-tigery-01_225_2026-07-07T12-47-17": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_226_2026-07-28T14-24-53": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_232_2026-07-11T15-36-18": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_237_2026-08-02T17-18-08": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_240_2026-08-31T09-50-31": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_245_2026-07-10T14-10-09": {
+    "kind": "fp",
+    "recurring_object": "ro_00582",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_246_2026-07-11T10-22-28": {
+    "kind": "fp",
+    "recurring_object": "ro_00584",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_246_2026-08-30T07-25-42": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_248_2026-08-30T08-35-29": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_sdis-tigery-01_259_2026-07-04T12-06-24": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_262_2026-07-10T09-30-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_266_2026-07-03T15-14-39": {
+    "kind": "fp",
+    "recurring_object": "ro_00571",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_267_2026-09-23T12-21-53": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
   "sdis-91_sdis-tigery-01_268_2026-07-02T17-44-32": {
     "kind": "fp",
     "recurring_object": "ro_00032",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_268_2026-07-04T14-42-54": {
+    "kind": "wildfire",
+    "recurring_object": null,
     "split": "train"
   },
   "sdis-91_sdis-tigery-01_271_2026-07-02T07-56-39": {
@@ -1909,9 +3574,94 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_sdis-tigery-01_271_2026-07-07T15-49-35": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_272_2026-07-03T16-10-11": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_272_2026-07-07T13-02-18": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_272_2026-07-07T13-18-47": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_272_2026-07-07T15-12-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_272_2026-07-07T15-27-01": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_274_2026-07-08T17-29-41": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_sdis-tigery-01_274_2026-08-14T11-13-03": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-01_283_2026-07-16T17-45-40": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_sdis-tigery-02_10_2026-09-24T12-24-33": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_12_2026-09-24T12-24-23": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_13_2026-07-22T17-56-47": {
+    "kind": "fp",
+    "recurring_object": "ro_00593",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_13_2026-08-09T17-56-03": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_15_2026-09-12T16-28-47": {
+    "kind": "fp",
+    "recurring_object": "ro_00689",
+    "split": "val"
+  },
+  "sdis-91_sdis-tigery-02_17_2026-07-11T04-06-05": {
+    "kind": "fp",
+    "recurring_object": "ro_00583",
+    "split": "train"
+  },
   "sdis-91_sdis-tigery-02_18_2026-08-05T05-08-55": {
     "kind": "fp",
     "recurring_object": "ro_00001",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_19_2026-07-04T13-59-20": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_19_2026-08-11T04-54-24": {
+    "kind": "fp",
+    "recurring_object": "ro_00618",
     "split": "train"
   },
   "sdis-91_sdis-tigery-02_22_2026-07-07T04-34-14": {
@@ -1919,7 +3669,162 @@
     "recurring_object": "ro_00004",
     "split": "train"
   },
+  "sdis-91_sdis-tigery-02_24_2026-09-05T13-54-02": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_24_2026-09-25T12-57-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_sdis-tigery-02_278_2026-07-05T16-51-08": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_27_2026-07-26T19-18-08": {
+    "kind": "fp",
+    "recurring_object": "ro_00595",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_282_2026-07-16T17-45-50": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_285_2026-07-28T13-52-26": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_sdis-tigery-02_287_2026-07-28T06-52-54": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_294_2026-07-07T13-47-30": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_296_2026-07-10T08-51-45": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_2_2026-07-09T15-56-32": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_300_2026-07-04T09-40-08": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_309_2026-08-26T15-01-17": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_312_2026-08-02T06-53-57": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_316_2026-07-06T12-45-45": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_sdis-tigery-02_327_2026-07-01T12-04-48": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_328_2026-07-01T12-05-18": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_328_2026-08-24T19-17-37": {
+    "kind": "fp",
+    "recurring_object": "ro_00641",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_329_2026-08-02T12-53-41": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
   "sdis-91_sdis-tigery-02_334_2026-07-12T11-56-22": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_335_2026-07-04T13-35-21": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_344_2026-07-16T17-40-10": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_348_2026-07-09T16-19-58": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_350_2026-07-31T16-03-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_352_2026-09-10T07-02-02": {
+    "kind": "fp",
+    "recurring_object": "ro_00677",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_352_2026-09-12T12-55-35": {
+    "kind": "fp",
+    "recurring_object": "ro_00688",
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_353_2026-08-27T12-17-01": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_354_2026-07-04T15-58-26": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_355_2026-07-09T07-18-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_sdis-tigery-02_358_2026-08-01T13-31-13": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_359_2026-08-11T13-21-25": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_36_2026-08-10T16-00-14": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_sdis-tigery-02_36_2026-09-24T09-54-45": {
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
@@ -1929,19 +3834,194 @@
     "recurring_object": null,
     "split": "train"
   },
+  "sdis-91_sdis-tigery-02_41_2026-08-25T07-02-51": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_43_2026-07-08T06-43-38": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_79_2026-07-11T14-58-13": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_81_2026-08-06T15-35-45": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_sdis-tigery-02_84_2026-08-04T15-42-31": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_128_2026-09-12T17-05-46": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "val"
+  },
+  "sdis-91_videlles-03_132_2026-09-11T07-40-52": {
+    "kind": "fp",
+    "recurring_object": "ro_00680",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_138_2026-08-07T10-12-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_142_2026-08-20T06-03-07": {
+    "kind": "fp",
+    "recurring_object": "ro_00631",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_152_2026-08-27T15-47-45": {
+    "kind": "fp",
+    "recurring_object": "ro_00648",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_153_2026-08-22T04-58-37": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_153_2026-08-28T15-20-26": {
+    "kind": "fp",
+    "recurring_object": "ro_00650",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_156_2026-09-15T07-40-01": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_videlles-03_175_2026-08-25T17-08-29": {
+    "kind": "fp",
+    "recurring_object": "ro_00643",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_181_2026-08-27T15-25-45": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
   "sdis-91_videlles-03_187_2026-08-06T19-09-57": {
     "kind": "fp",
     "recurring_object": "ro_00102",
     "split": "train"
+  },
+  "sdis-91_videlles-03_188_2026-09-21T05-58-46": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_192_2026-08-17T12-37-57": {
+    "kind": "fp",
+    "recurring_object": "ro_00626",
+    "split": "val"
   },
   "sdis-91_videlles-03_194_2026-08-04T07-29-41": {
     "kind": "fp",
     "recurring_object": "ro_00200",
     "split": "val"
   },
+  "sdis-91_videlles-03_194_2026-09-22T13-33-11": {
+    "kind": "fp",
+    "recurring_object": "ro_00709",
+    "split": "val"
+  },
+  "sdis-91_videlles-03_230_2026-08-12T15-50-52": {
+    "kind": "fp",
+    "recurring_object": "ro_00620",
+    "split": "train"
+  },
   "sdis-91_videlles-03_240_2026-08-06T14-09-09": {
     "kind": "fp",
     "recurring_object": "ro_00202",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_248_2026-08-08T15-07-11": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_248_2026-08-14T19-14-52": {
+    "kind": "fp",
+    "recurring_object": "ro_00624",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_248_2026-09-14T15-35-57": {
+    "kind": "fp",
+    "recurring_object": "ro_00693",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_251_2026-09-25T14-33-52": {
+    "kind": "fp",
+    "recurring_object": "ro_00720",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_261_2026-08-13T10-38-09": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_261_2026-09-23T15-20-28": {
+    "kind": "fp",
+    "recurring_object": "ro_00713",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_263_2026-08-26T15-48-33": {
+    "kind": "fp",
+    "recurring_object": "ro_00646",
+    "split": "val"
+  },
+  "sdis-91_videlles-03_264_2026-08-08T15-06-29": {
+    "kind": "fp",
+    "recurring_object": "ro_00615",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_269_2026-09-28T12-25-36": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_270_2026-09-28T12-27-35": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_274_2026-09-09T16-34-10": {
+    "kind": "fp",
+    "recurring_object": "ro_00675",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_281_2026-09-09T14-16-49": {
+    "kind": "fp",
+    "recurring_object": "ro_00674",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_284_2026-09-12T11-45-06": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "test"
+  },
+  "sdis-91_videlles-03_294_2026-08-26T07-40-17": {
+    "kind": "fp",
+    "recurring_object": "ro_00645",
+    "split": "train"
+  },
+  "sdis-91_videlles-03_298_2026-09-16T16-42-43": {
+    "kind": "wildfire",
+    "recurring_object": null,
+    "split": "train"
+  },
+  "sdis-91_videlles-03_305_2026-08-06T14-59-36": {
+    "kind": "wildfire",
+    "recurring_object": null,
     "split": "train"
   },
   "sis-67_betschdorf-01_106_2026-07-03T04-16-46": {
@@ -4572,6 +6652,11 @@
   "sis-67_haguenau-02_279_2026-08-03T17-18-45": {
     "kind": "wildfire",
     "recurring_object": null,
+    "split": "train"
+  },
+  "sis-67_haguenau-02_280_2026-08-21T16-53-53": {
+    "kind": "fp",
+    "recurring_object": "ro_00195",
     "split": "train"
   },
   "sis-67_haguenau-02_281_2026-09-11T06-52-53": {
