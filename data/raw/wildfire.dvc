@@ -1,6 +1,6 @@
 outs:
-- md5: 25fca687cf358e5147ecbc3ead7a30db.dir
-  size: 7920932788
-  nfiles: 132882
+- md5: 360d5224c908e5e6884def85ff6aa76a.dir
+  size: 7843858487
+  nfiles: 131872
   hash: md5
   path: wildfire

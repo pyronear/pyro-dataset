@@ -401,9 +401,9 @@ Things that must never happen, whatever the shortcut looks like:
   `sequential_test_lock.json` — the single sanctioned exception is editing an
   object's `"split"` in the ledger **before its first ingest**, which is
   equivalent to `--force-train`.
-- Committing a lockfile diff that removes or reorders lines. Done once, in
-  v4.6.0, when a clean-up and a label review removed folders from the pool — which is why v4.6.0
-  is a new baseline, not comparable with v4.5.x. Do not do it again: a folder
+- Committing a lockfile diff that removes or reorders lines. Done twice, in
+  v4.6.0 (a clean-up and a label review) and v4.9.0 (a label review), which is why each
+  is a new baseline, not comparable with the release before it. Do not do it casually: a folder
   that must leave the test pool is a new baseline, and has to be called one.
 - Regenerating any of the three state files from scratch: they are history, and
   losing them re-rolls split decisions that models have already been evaluated

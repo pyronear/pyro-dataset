@@ -3560,9 +3560,7 @@
       0.32
     ],
     "camera": "adf_montgros-01",
-    "ingested_folders": [
-      "adf_montgros-01_6_2026-07-22T09-39-24"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:54975"
     ],
@@ -4071,9 +4069,7 @@
       0.537
     ],
     "camera": "sdis-77_moret-sur-loing-02",
-    "ingested_folders": [
-      "sdis-77_moret-sur-loing-02_330_2026-08-03T17-26-47"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:56731"
     ],
@@ -6609,9 +6605,7 @@
       0.312
     ],
     "camera": "sis-67_cis-petersbach-01",
-    "ingested_folders": [
-      "sis-67_cis-petersbach-01_326_2026-07-18T08-22-55"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:54389"
     ],
@@ -8171,9 +8165,7 @@
       0.32
     ],
     "camera": "sis-67_cis-petersbach-01",
-    "ingested_folders": [
-      "sis-67_cis-petersbach-01_323_2026-08-21T09-48-43"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:59528"
     ],
@@ -10340,9 +10332,7 @@
       0.7605
     ],
     "camera": "sdis-12_pouncho-agast-01",
-    "ingested_folders": [
-      "sdis-12_pouncho-agast-01_341_2026-06-19T09-44-16"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:48507"
     ],
@@ -10357,9 +10347,7 @@
       0.617
     ],
     "camera": "sdis-12_pouncho-agast-02",
-    "ingested_folders": [
-      "sdis-12_pouncho-agast-02_336_2026-06-19T09-47-46"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:48508"
     ],
@@ -10425,9 +10413,7 @@
       0.365
     ],
     "camera": "sdis-91_chateau-eau-milly-la-foret-01",
-    "ingested_folders": [
-      "sdis-91_chateau-eau-milly-la-foret-01_164_2026-07-02T14-33-28"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:50802"
     ],
@@ -10459,9 +10445,7 @@
       0.4555
     ],
     "camera": "sdis-91_sdis-tigery-01",
-    "ingested_folders": [
-      "sdis-91_sdis-tigery-01_266_2026-07-03T15-14-39"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:51116"
     ],
@@ -10510,9 +10494,7 @@
       0.363
     ],
     "camera": "sdis-91_chateau-eau-milly-la-foret-02",
-    "ingested_folders": [
-      "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-04T13-27-25"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:51335"
     ],
@@ -10595,9 +10577,7 @@
       0.459
     ],
     "camera": "sdis-91_chateau-eau-milly-la-foret-02",
-    "ingested_folders": [
-      "sdis-91_chateau-eau-milly-la-foret-02_307_2026-07-07T15-14-34"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:52200"
     ],
@@ -10680,9 +10660,7 @@
       0.432
     ],
     "camera": "sdis-91_sdis-tigery-01",
-    "ingested_folders": [
-      "sdis-91_sdis-tigery-01_246_2026-07-11T10-22-28"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:52983"
     ],
@@ -10697,9 +10675,7 @@
       0.3765
     ],
     "camera": "sdis-91_sdis-tigery-01",
-    "ingested_folders": [
-      "sdis-91_sdis-tigery-01_169_2026-07-12T15-26-37"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:53232"
     ],
@@ -10731,9 +10707,7 @@
       0.325
     ],
     "camera": "sdis-91_sdis-tigery-01",
-    "ingested_folders": [
-      "sdis-91_sdis-tigery-01_154_2026-07-13T12-54-06"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:53365"
     ],
@@ -10834,9 +10808,7 @@
       0.438
     ],
     "camera": "sdis-91_sdis-tigery-02",
-    "ingested_folders": [
-      "sdis-91_sdis-tigery-02_13_2026-07-22T17-56-47"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:55062"
     ],
@@ -10936,9 +10908,7 @@
       0.665
     ],
     "camera": "sdis-12_pouncho-agast-01",
-    "ingested_folders": [
-      "sdis-12_pouncho-agast-01_257_2026-07-30T15-20-11"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:56306"
     ],
@@ -11004,9 +10974,7 @@
       0.6395
     ],
     "camera": "sdis-12_pouncho-agast-01",
-    "ingested_folders": [
-      "sdis-12_pouncho-agast-01_216_2026-08-02T11-59-02"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:56588"
     ],
@@ -11296,9 +11264,7 @@
       0.366
     ],
     "camera": "sdis-91_chateau-eau-milly-la-foret-01",
-    "ingested_folders": [
-      "sdis-91_chateau-eau-milly-la-foret-01_246_2026-08-12T15-17-37"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:58028"
     ],
@@ -12631,9 +12597,7 @@
       0.537
     ],
     "camera": "sdis-12_pouncho-agast-02",
-    "ingested_folders": [
-      "sdis-12_pouncho-agast-02_347_2026-09-15T08-38-20"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:65988"
     ],
@@ -12837,9 +12801,7 @@
       0.785
     ],
     "camera": "sdis-12_pouncho-agast-01",
-    "ingested_folders": [
-      "sdis-12_pouncho-agast-01_226_2026-09-22T12-16-34"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:67943"
     ],
@@ -12973,9 +12935,7 @@
       0.6255
     ],
     "camera": "sdis-12_pouncho-agast-02",
-    "ingested_folders": [
-      "sdis-12_pouncho-agast-02_349_2026-09-24T13-26-54"
-    ],
+    "ingested_folders": [],
     "seen_alerts": [
       "pyronear_french:68608"
     ],
