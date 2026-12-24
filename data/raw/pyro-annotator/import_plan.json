@@ -54,11 +54,6 @@
     "recurring_object": "ro_00067",
     "split": "train"
   },
-  "adf_montgros-01_6_2026-07-22T09-39-24": {
-    "kind": "fp",
-    "recurring_object": "ro_00169",
-    "split": "train"
-  },
   "adf_montgros-02_24_2026-07-16T07-30-06": {
     "kind": "fp",
     "recurring_object": "ro_00061",
@@ -153,21 +148,6 @@
     "kind": "wildfire",
     "recurring_object": null,
     "split": "train"
-  },
-  "germersheim_germersheim-01_71_2026-07-01T07-46-48": {
-    "kind": "wildfire",
-    "recurring_object": null,
-    "split": "test"
-  },
-  "germersheim_germersheim-01_71_2026-07-01T12-56-52": {
-    "kind": "wildfire",
-    "recurring_object": null,
-    "split": "test"
-  },
-  "germersheim_germersheim-01_77_2026-07-01T18-54-51": {
-    "kind": "wildfire",
-    "recurring_object": null,
-    "split": "test"
   },
   "germersheim_germersheim-02_13_2026-07-03T03-03-25": {
     "kind": "fp",
@@ -274,11 +254,6 @@
     "recurring_object": null,
     "split": "test"
   },
-  "sdis-12_pouncho-agast-01_216_2026-08-02T11-59-02": {
-    "kind": "fp",
-    "recurring_object": "ro_00603",
-    "split": "train"
-  },
   "sdis-12_pouncho-agast-01_221_2026-07-22T14-52-32": {
     "kind": "wildfire",
     "recurring_object": null,
@@ -287,11 +262,6 @@
   "sdis-12_pouncho-agast-01_226_2026-09-08T10-45-53": {
     "kind": "fp",
     "recurring_object": "ro_00670",
-    "split": "train"
-  },
-  "sdis-12_pouncho-agast-01_226_2026-09-22T12-16-34": {
-    "kind": "fp",
-    "recurring_object": "ro_00708",
     "split": "train"
   },
   "sdis-12_pouncho-agast-01_230_2026-08-21T15-44-47": {
@@ -348,11 +318,6 @@
     "kind": "fp",
     "recurring_object": "ro_00628",
     "split": "train"
-  },
-  "sdis-12_pouncho-agast-01_257_2026-07-30T15-20-11": {
-    "kind": "fp",
-    "recurring_object": "ro_00599",
-    "split": "val"
   },
   "sdis-12_pouncho-agast-01_257_2026-08-30T17-14-49": {
     "kind": "fp",
@@ -504,11 +469,6 @@
     "recurring_object": null,
     "split": "test"
   },
-  "sdis-12_pouncho-agast-01_341_2026-06-19T09-44-16": {
-    "kind": "fp",
-    "recurring_object": "ro_00564",
-    "split": "train"
-  },
   "sdis-12_pouncho-agast-02_103_2026-08-26T05-57-24": {
     "kind": "fp",
     "recurring_object": "ro_00644",
@@ -544,11 +504,6 @@
     "recurring_object": null,
     "split": "train"
   },
-  "sdis-12_pouncho-agast-02_336_2026-06-19T09-47-46": {
-    "kind": "fp",
-    "recurring_object": "ro_00565",
-    "split": "train"
-  },
   "sdis-12_pouncho-agast-02_338_2026-08-22T07-32-38": {
     "kind": "fp",
     "recurring_object": "ro_00638",
@@ -574,11 +529,6 @@
     "recurring_object": "ro_00692",
     "split": "train"
   },
-  "sdis-12_pouncho-agast-02_347_2026-09-15T08-38-20": {
-    "kind": "fp",
-    "recurring_object": "ro_00696",
-    "split": "test"
-  },
   "sdis-12_pouncho-agast-02_348_2026-09-11T12-16-32": {
     "kind": "fp",
     "recurring_object": "ro_00684",
@@ -588,11 +538,6 @@
     "kind": "fp",
     "recurring_object": "ro_00698",
     "split": "train"
-  },
-  "sdis-12_pouncho-agast-02_349_2026-09-24T13-26-54": {
-    "kind": "fp",
-    "recurring_object": "ro_00716",
-    "split": "test"
   },
   "sdis-12_pouncho-agast-02_350_2026-09-21T14-10-32": {
     "kind": "fp",
@@ -1454,11 +1399,6 @@
     "recurring_object": null,
     "split": "train"
   },
-  "sdis-77_moret-sur-loing-02_330_2026-08-03T17-26-47": {
-    "kind": "fp",
-    "recurring_object": "ro_00199",
-    "split": "train"
-  },
   "sdis-77_moret-sur-loing-02_336_2026-08-06T15-36-42": {
     "kind": "wildfire",
     "recurring_object": null,
@@ -2134,11 +2074,6 @@
     "recurring_object": "ro_00726",
     "split": "test"
   },
-  "sdis-91_chateau-eau-milly-la-foret-01_164_2026-07-02T14-33-28": {
-    "kind": "fp",
-    "recurring_object": "ro_00569",
-    "split": "test"
-  },
   "sdis-91_chateau-eau-milly-la-foret-01_165_2026-07-03T11-38-49": {
     "kind": "fp",
     "recurring_object": "ro_00119",
@@ -2329,11 +2264,6 @@
     "recurring_object": "ro_00048",
     "split": "train"
   },
-  "sdis-91_chateau-eau-milly-la-foret-01_246_2026-08-12T15-17-37": {
-    "kind": "fp",
-    "recurring_object": "ro_00619",
-    "split": "val"
-  },
   "sdis-91_chateau-eau-milly-la-foret-01_248_2026-07-04T11-54-16": {
     "kind": "wildfire",
     "recurring_object": null,
@@ -2508,11 +2438,6 @@
     "kind": "fp",
     "recurring_object": "ro_00651",
     "split": "train"
-  },
-  "sdis-91_chateau-eau-milly-la-foret-02_307_2026-07-07T15-14-34": {
-    "kind": "fp",
-    "recurring_object": "ro_00579",
-    "split": "test"
   },
   "sdis-91_chateau-eau-milly-la-foret-02_310_2026-07-10T12-38-44": {
     "kind": "wildfire",
@@ -2989,11 +2914,6 @@
     "recurring_object": null,
     "split": "test"
   },
-  "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-04T13-27-25": {
-    "kind": "fp",
-    "recurring_object": "ro_00574",
-    "split": "train"
-  },
   "sdis-91_chateau-eau-milly-la-foret-02_88_2026-07-05T15-57-57": {
     "kind": "wildfire",
     "recurring_object": null,
@@ -3454,19 +3374,9 @@
     "recurring_object": "ro_00610",
     "split": "train"
   },
-  "sdis-91_sdis-tigery-01_154_2026-07-13T12-54-06": {
-    "kind": "fp",
-    "recurring_object": "ro_00587",
-    "split": "train"
-  },
   "sdis-91_sdis-tigery-01_158_2026-07-07T19-42-48": {
     "kind": "fp",
     "recurring_object": "ro_00580",
-    "split": "train"
-  },
-  "sdis-91_sdis-tigery-01_169_2026-07-12T15-26-37": {
-    "kind": "fp",
-    "recurring_object": "ro_00585",
     "split": "train"
   },
   "sdis-91_sdis-tigery-01_170_2026-07-04T16-27-56": {
@@ -3524,11 +3434,6 @@
     "recurring_object": "ro_00582",
     "split": "train"
   },
-  "sdis-91_sdis-tigery-01_246_2026-07-11T10-22-28": {
-    "kind": "fp",
-    "recurring_object": "ro_00584",
-    "split": "train"
-  },
   "sdis-91_sdis-tigery-01_246_2026-08-30T07-25-42": {
     "kind": "wildfire",
     "recurring_object": null,
@@ -3547,11 +3452,6 @@
   "sdis-91_sdis-tigery-01_262_2026-07-10T09-30-21": {
     "kind": "wildfire",
     "recurring_object": null,
-    "split": "train"
-  },
-  "sdis-91_sdis-tigery-01_266_2026-07-03T15-14-39": {
-    "kind": "fp",
-    "recurring_object": "ro_00571",
     "split": "train"
   },
   "sdis-91_sdis-tigery-01_267_2026-09-23T12-21-53": {
@@ -3627,11 +3527,6 @@
   "sdis-91_sdis-tigery-02_12_2026-09-24T12-24-23": {
     "kind": "wildfire",
     "recurring_object": null,
-    "split": "train"
-  },
-  "sdis-91_sdis-tigery-02_13_2026-07-22T17-56-47": {
-    "kind": "fp",
-    "recurring_object": "ro_00593",
     "split": "train"
   },
   "sdis-91_sdis-tigery-02_13_2026-08-09T17-56-03": {
@@ -4877,16 +4772,6 @@
   "sis-67_cis-petersbach-01_322_2026-07-17T17-53-26": {
     "kind": "fp",
     "recurring_object": "ro_00324",
-    "split": "train"
-  },
-  "sis-67_cis-petersbach-01_323_2026-08-21T09-48-43": {
-    "kind": "fp",
-    "recurring_object": "ro_00437",
-    "split": "train"
-  },
-  "sis-67_cis-petersbach-01_326_2026-07-18T08-22-55": {
-    "kind": "fp",
-    "recurring_object": "ro_00346",
     "split": "train"
   },
   "sis-67_cis-petersbach-01_335_2026-08-09T10-18-35": {
