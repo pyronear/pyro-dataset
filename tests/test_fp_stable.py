@@ -61,6 +61,15 @@ def test_the_same_artefact_never_fills_a_slot(tmp_path):
     assert set(pick(items, emb, tmp_path, 5, ["s0"])) == {"s0", "s2", "s3", "s4", "s5"}
 
 
+def test_overlap_chains_count_as_one_artefact(tmp_path):
+    """s0-s1 and s1-s2 overlap, s0-s2 do not: s2 is still the recorded object."""
+    items, emb = make_pool(tmp_path, 5)
+    for i, x in enumerate((0.50, 0.53, 0.56)):
+        label = tmp_path / f"s{i}" / "labels" / "a.txt"
+        label.write_text(f"99 {x} 0.8 0.2 0.2 0.9\n")
+    assert set(pick(items, emb, tmp_path, 5, ["s0"])) == {"s0", "s3", "s4"}
+
+
 def test_a_missing_file_is_an_error(tmp_path):
     with pytest.raises(SystemExit, match="missing"):
         load_recorded(tmp_path / "nope.json", "train")

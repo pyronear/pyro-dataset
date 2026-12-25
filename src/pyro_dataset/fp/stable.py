@@ -56,23 +56,27 @@ def stable_select(
     if missing <= 0:
         return kept
 
-    def main_box(i: int):
-        return nms_top1(load_seq_boxes(data_dir / items[i]["sequence_folder"]), nms_iou)
-
-    kept_boxes: dict[str, list] = {}
-    for i in kept:
-        if (box := main_box(i)) is not None:
-            kept_boxes.setdefault(items[i]["camera"], []).append(box)
-
-    taken = set(kept)
-    free = []
-    for i, item in enumerate(items):
-        if i in taken:
+    boxes = {
+        i: nms_top1(load_seq_boxes(data_dir / item["sequence_folder"]), nms_iou)
+        for i, item in enumerate(items)
+    }
+    # Follow overlap chains (A-B, B-C): the whole group is one artefact.
+    free = set(boxes) - set(kept)
+    frontier = list(kept)
+    while frontier:
+        a = frontier.pop()
+        if boxes[a] is None:
             continue
-        others = kept_boxes.get(item["camera"], [])
-        box = main_box(i) if others else None
-        if box is None or all(iou_xyxyn(box, other) <= match_iou for other in others):
-            free.append(i)
+        same = {
+            b
+            for b in free
+            if items[b]["camera"] == items[a]["camera"]
+            and boxes[b] is not None
+            and iou_xyxyn(boxes[a], boxes[b]) > match_iou
+        }
+        free -= same
+        frontier.extend(same)
+    free = sorted(free)
 
     filled = two_stage_select(
         items=[items[i] for i in free],
