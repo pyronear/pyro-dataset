@@ -499,6 +499,8 @@ def main() -> None:
     print("  dvc repro compute_fp_embeddings")
     print("  uv run python scripts/freeze_test_selection.py")
     print("  dvc repro")
+    print("  uv run python scripts/record_fp_selection.py")
+    print("  dvc repro")
 
 
 if __name__ == "__main__":
