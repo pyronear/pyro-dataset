@@ -26,7 +26,9 @@ Output structure:
         fp/
           ...
 
-Sampling strategy for FP (train and val): two-stage clustering
+Sampling strategy for FP (train and val): the previous release's picks are kept
+(--fp-selection, see src/pyro_dataset/fp/stable.py), then two-stage clustering
+fills the open slots:
   Stage 1 — bbox-overlap atoms per camera (NMS top-1 main bbox; intra-camera
             union-find with IoU > match_iou).
   Stage 2 — KMeans(k = quota) on the DINOv2 embedding of each atom rep.
@@ -51,6 +53,8 @@ Arguments:
     --output-test       Output directory for test (default: data/processed/sequential_test).
     --test-lockfile     Append-only lockfile holding the test FP folders
                         (default: data/raw/sequential_test_lock.json).
+    --fp-selection      Train/val FP folders picked by the previous release
+                        (default: data/raw/sequential_fp_selection.json).
     --random-seed       Random seed for KMeans init (default: 0).
     --nms-iou           NMS IoU for intra-sequence main bbox (default: 0.3).
     --match-iou         IoU threshold for intra-camera atoms (default: 0.7).
@@ -70,8 +74,8 @@ from pyro_dataset.fp.selection import (
     load_embeddings,
     partition_pinned,
     remaining_quota,
-    two_stage_select,
 )
+from pyro_dataset.fp.stable import load_recorded, stable_select
 
 SPLITS = ["train", "val", "test"]
 
@@ -109,6 +113,12 @@ def make_cli_parser() -> argparse.ArgumentParser:
         type=Path,
         default=Path("data/raw/sequential_test_lock.json"),
         help="Append-only lockfile that IS the FP half of the test split.",
+    )
+    parser.add_argument(
+        "--fp-selection",
+        type=Path,
+        default=Path("data/raw/sequential_fp_selection.json"),
+        help="Train/val FP folders picked by the previous release, kept first.",
     )
     parser.add_argument("--random-seed", type=int, default=0)
     parser.add_argument("--nms-iou", type=float, default=0.3)
@@ -276,11 +286,12 @@ if __name__ == "__main__":
 
                 emb = emb[_np.asarray(keep_mask)]
 
-            selected_idx = two_stage_select(
+            selected_idx = stable_select(
                 items=items_kept,
                 embeddings=emb,
                 data_dir=fp_data_dir,
                 quota=quota,
+                recorded=load_recorded(args["fp_selection"], split),
                 nms_iou=nms_iou,
                 match_iou=match_iou,
                 seed=seed,
@@ -289,7 +300,7 @@ if __name__ == "__main__":
                 fp_data_dir / items_kept[i]["sequence_folder"] for i in selected_idx
             ]
             n_fp = len(selected_fp_paths)
-            strategy = f"two_stage; {len(pinned_seqs)} pinned from the annotator"
+            strategy = f"stable two_stage; {len(pinned_seqs)} pinned from the annotator"
 
         logging.info(
             f"{split}: {n_wf} WF + {n_fp} FP sequences → {out}/{split}/  ({strategy})"

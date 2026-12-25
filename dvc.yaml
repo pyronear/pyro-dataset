@@ -39,6 +39,7 @@ stages:
       --wf-dataset data/processed/wildfire_yolo
       --embeddings-dir data/interim/fp_sequence_embeddings
       --recurring-objects data/raw/pyro-annotator/recurring_objects.json
+      --fp-selection data/raw/yolo_fp_selection.json
       --output data/processed/fp_yolo
       --random-seed 0
     deps:
@@ -47,6 +48,8 @@ stages:
       - data/raw/fp/registry.json
       - data/raw/fp/data
       - data/raw/pyro-annotator/recurring_objects.json
+      - data/raw/yolo_fp_selection.json
+      - src/pyro_dataset/fp/stable.py
       - data/processed/wildfire_yolo
       - data/interim/fp_sequence_embeddings/val
       - data/interim/fp_sequence_embeddings/train
@@ -80,12 +83,14 @@ stages:
       --output-train-val data/processed/sequential_train_val
       --output-test data/processed/sequential_test
       --test-lockfile data/raw/sequential_test_lock.json
+      --fp-selection data/raw/sequential_fp_selection.json
       --random-seed 0
     deps:
       - scripts/build_sequential_dataset.py
       - src/pyro_dataset/constants.py
       - src/pyro_dataset/fp/selection.py
       - src/pyro_dataset/fp/lockfile.py
+      - src/pyro_dataset/fp/stable.py
       - data/raw/wildfire/registry.json
       - data/raw/wildfire/data
       - data/raw/fp/registry.json
@@ -93,6 +98,7 @@ stages:
       - data/interim/fp_sequence_embeddings/val
       - data/interim/fp_sequence_embeddings/train
       - data/raw/sequential_test_lock.json
+      - data/raw/sequential_fp_selection.json
     outs:
       - data/processed/sequential_train_val
       - data/processed/sequential_test:

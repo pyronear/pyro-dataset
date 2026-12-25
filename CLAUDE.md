@@ -102,6 +102,11 @@ uv run python scripts/add_data.py --src data/interim/pyro-annotator/sequences/fp
 # 4. Refresh embeddings, then append the new test negatives to the lockfile
 dvc repro compute_fp_embeddings
 uv run python scripts/freeze_test_selection.py
+
+# 5. Rebuild, record the train/val false positives used, rebuild (same outputs)
+dvc repro
+uv run python scripts/record_fp_selection.py
+dvc repro
 ```
 
 Run step 1 with `--dry-run` first: it reports the quota, how many recurring objects
@@ -155,6 +160,12 @@ What differs from the platform loop:
   needs a freeze before the next `dvc repro`, or the build errors on the
   stale lockfile.
   Design: `docs/specs/2026-08-14-annotator-test-growth-design.md`.
+- **Train/val false positives are stable.** Both builds keep the previous
+  release's picks, recorded in `data/raw/sequential_fp_selection.json` and
+  `data/raw/yolo_fp_selection.json`, and cluster only to fill open slots.
+  Without them KMeans re-rolls about a quarter of the picks whenever the pool
+  changes. Written only by `scripts/record_fp_selection.py`, after a build;
+  commit them with the lockfile.
 - **False-positive boxes are class 99**, not `0`: they mark where the detector
   fired, not smoke. Annotator-sourced FP sequences are never embedded — their
   identity comes from `recurring_objects.json` — and in train and val both
