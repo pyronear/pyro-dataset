@@ -104,6 +104,28 @@ stages:
       - data/processed/sequential_test:
           remote: awspyronear-private
 
+  # Train false positives beyond the 1:1 balance, for trainings that draw new
+  # negatives at each epoch. Separate output: sequential_train_val is unchanged.
+  build_sequential_fp_extra:
+    cmd: >-
+      uv run python scripts/build_sequential_fp_extra.py
+      --registry data/raw/fp/registry.json
+      --data-dir data/raw/fp/data
+      --recurring-objects data/raw/pyro-annotator/recurring_objects.json
+      --train-dir data/processed/sequential_train_val/train
+      --output data/processed/sequential_train_fp_extra
+    deps:
+      - scripts/build_sequential_fp_extra.py
+      - src/pyro_dataset/constants.py
+      - src/pyro_dataset/fp/groups.py
+      - src/pyro_dataset/fp/selection.py
+      - data/raw/fp/registry.json
+      - data/raw/fp/data
+      - data/raw/pyro-annotator/recurring_objects.json
+      - data/processed/sequential_train_val/train
+    outs:
+      - data/processed/sequential_train_fp_extra
+
   test_data_leakage:
     cmd: >-
       uv run pytest tests/test_data_leakage.py -v
@@ -116,6 +138,7 @@ stages:
       - data/processed/yolo_test
       - data/processed/sequential_train_val
       - data/processed/sequential_test
+      - data/processed/sequential_train_fp_extra
       - data/raw/pyro-annotator/recurring_objects.json
       - data/raw/wildfire
       - data/raw/fp

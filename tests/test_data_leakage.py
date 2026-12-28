@@ -21,6 +21,7 @@ Datasets covered:
 - yolo_train_val     – YOLO train/val (images/train, images/val)  \\ checked against
 - yolo_test          – YOLO test      (images/test)               //
 - sequential_train_val + sequential_test – sequential datasets for wildfire and fp
+- sequential_train_fp_extra – train false positives beyond the 1:1 balance
 """
 
 import collections
@@ -174,6 +175,34 @@ def test_sequential_sequences_have_enough_images(split_dir: Path) -> None:
         and len(list((seq / "images").glob("*.jpg"))) < MIN_SEQUENCE_IMAGES
     )
     assert not short, f"{len(short)} short sequence(s), e.g. {short[:3]}"
+
+
+SEQ_FP_EXTRA = PROCESSED / "sequential_train_fp_extra"
+
+
+@pytest.mark.parametrize(
+    "other",
+    [SEQ_TRAIN_VAL / "train", SEQ_TRAIN_VAL / "val", SEQ_TEST / "test"],
+    ids=["train", "val", "test"],
+)
+def test_extra_train_fps_are_nowhere_else(other: Path) -> None:
+    """Extra train false positives repeat no sequence and no image."""
+    extra = SEQ_FP_EXTRA / "fp"
+    _skip_if_missing(extra, other)
+    for category in SEQ_CATEGORIES:
+        assert not _seq_folders(extra) & _seq_folders(other / category)
+        assert not _seq_images(extra) & _seq_images(other / category)
+
+
+def test_extra_train_fps_are_registered_in_train() -> None:
+    extra = SEQ_FP_EXTRA / "fp"
+    _skip_if_missing(extra, FP_REGISTRY_PATH)
+    train = {
+        s["folder"]
+        for s in json.loads(FP_REGISTRY_PATH.read_text())["sequences"]
+        if s["split"] == "train"
+    }
+    assert _seq_folders(extra) <= train
 
 
 # ---------------------------------------------------------------------------

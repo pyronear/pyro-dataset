@@ -937,3 +937,48 @@ stages:
       md5: 128d93405ad6cb9fb981d0d681502110.dir
       size: 2230004395
       nfiles: 34621
+  build_sequential_fp_extra:
+    cmd: uv run python scripts/build_sequential_fp_extra.py --registry data/raw/fp/registry.json
+      --data-dir data/raw/fp/data --recurring-objects data/raw/pyro-annotator/recurring_objects.json
+      --train-dir data/processed/sequential_train_val/train --output data/processed/sequential_train_fp_extra
+    deps:
+    - path: data/processed/sequential_train_val/train
+      hash: md5
+      md5: c57035a7970b097a1b6d19e91ee360bb.dir
+      size: 9946435164
+      nfiles: 163404
+    - path: data/raw/fp/data
+      hash: md5
+      md5: 272936e0ac2667879f3c10208c234c93.dir
+      size: 13186362365
+      nfiles: 234554
+    - path: data/raw/fp/registry.json
+      hash: md5
+      md5: 21aa98a16fa7191fbebb3d872e7224d3
+      size: 1498972
+    - path: data/raw/pyro-annotator/recurring_objects.json
+      hash: md5
+      md5: ec24722f9104f490133d870ba181817c
+      size: 263571
+    - path: scripts/build_sequential_fp_extra.py
+      hash: md5
+      md5: 421bb5e51541dec9268d9706cbb266ae
+      size: 3950
+    - path: src/pyro_dataset/constants.py
+      hash: md5
+      md5: 385dd764a3296d1936a1e98f07454b64
+      size: 610
+    - path: src/pyro_dataset/fp/groups.py
+      hash: md5
+      md5: a20529c659f56c3b5503d88907200ec1
+      size: 1613
+    - path: src/pyro_dataset/fp/selection.py
+      hash: md5
+      md5: e8b6b6673a571baeba4f94e18faeb98a
+      size: 10121
+    outs:
+    - path: data/processed/sequential_train_fp_extra
+      hash: md5
+      md5: 82a20515d81eca8bcafff7a1a5ba0968.dir
+      size: 4363876147
+      nfiles: 72447
