@@ -962,8 +962,8 @@ stages:
       size: 263571
     - path: scripts/build_sequential_fp_extra.py
       hash: md5
-      md5: 421bb5e51541dec9268d9706cbb266ae
-      size: 3950
+      md5: 3b7f920c229dc181a84189232fdecfba
+      size: 3995
     - path: src/pyro_dataset/constants.py
       hash: md5
       md5: 385dd764a3296d1936a1e98f07454b64

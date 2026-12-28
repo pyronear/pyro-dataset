@@ -89,6 +89,7 @@ def main() -> None:
 
     if args.output.exists():
         shutil.rmtree(args.output)
+    (args.output / "fp").mkdir(parents=True)
     for folder in extra:
         for sub in ("images", "labels"):
             shutil.copytree(
