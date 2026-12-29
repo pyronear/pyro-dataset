@@ -12,7 +12,9 @@ Quota per split (in IMAGES, computed from wildfire image counts):
 Sampling strategy:
   • train, val — annotator-sourced sequences first: one image per recurring
       object (identity from data/raw/pyro-annotator/recurring_objects.json,
-      deterministic frame pick), then TWO-STAGE clustering fills the rest
+      deterministic frame pick), then the previous release's picks
+      (--fp-selection, see src/pyro_dataset/fp/stable.py), then TWO-STAGE
+      clustering fills the rest
       (selects diverse sequences):
       1. Bbox-overlap grouping per camera (NMS top-1 main bbox; intra-camera
          union-find with IoU > 0.7) → "atoms" (each ≡ same recurring artefact
@@ -49,6 +51,8 @@ Arguments:
     --embeddings-dir   Per-split DINOv2 embeddings root for train/val
                        (default: data/interim/fp_sequence_embeddings).
     --output           Output directory (default: data/processed/fp_yolo).
+    --fp-selection     Train/val FP folders picked by the previous release
+                       (default: data/raw/yolo_fp_selection.json).
     --random-seed      Random seed for KMeans init + round-robin tie-break (default: 0).
     --nms-iou          NMS IoU for intra-sequence main bbox extraction (default: 0.3).
     --match-iou        IoU threshold for intra-camera bbox-overlap atoms (default: 0.7).
@@ -69,8 +73,8 @@ from pyro_dataset.fp.selection import (
     load_embeddings,
     partition_pinned,
     remaining_quota,
-    two_stage_select,
 )
+from pyro_dataset.fp.stable import load_recorded, stable_select
 
 SPLITS = ["train", "val", "test"]
 FP_RATIO = {"train": 0.1, "val": 0.1, "test": 0.5}
@@ -101,6 +105,12 @@ def make_cli_parser() -> argparse.ArgumentParser:
         help="Recurring-object ledger; identity for annotator-sourced (pinned) sequences.",
     )
     parser.add_argument("--output", type=Path, default=Path("data/processed/fp_yolo"))
+    parser.add_argument(
+        "--fp-selection",
+        type=Path,
+        default=Path("data/raw/yolo_fp_selection.json"),
+        help="Train/val FP folders picked by the previous release, kept first.",
+    )
     parser.add_argument("--random-seed", type=int, default=0)
     parser.add_argument(
         "--nms-iou",
@@ -312,11 +322,12 @@ if __name__ == "__main__":
             pinned_seqs, _ = partition_pinned(by_split_seqs[split])
             pinned = select_pinned_images(pinned_seqs, ledger, data_dir)
             emb, items = load_embeddings(embeddings_dir, split)
-            selected_idx = two_stage_select(
+            selected_idx = stable_select(
                 items=items,
                 embeddings=emb,
                 data_dir=data_dir,
                 quota=remaining_quota(quota, pinned),
+                recorded=load_recorded(args["fp_selection"], split),
                 nms_iou=nms_iou,
                 match_iou=match_iou,
                 seed=seed,

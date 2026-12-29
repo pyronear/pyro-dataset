@@ -593,7 +593,8 @@ stages:
     cmd: uv run python scripts/build_fp_yolo_dataset.py --registry data/raw/fp/registry.json
       --data-dir data/raw/fp/data --wf-dataset data/processed/wildfire_yolo --embeddings-dir
       data/interim/fp_sequence_embeddings --recurring-objects data/raw/pyro-annotator/recurring_objects.json
-      --output data/processed/fp_yolo --random-seed 0
+      --fp-selection data/raw/yolo_fp_selection.json --output data/processed/fp_yolo
+      --random-seed 0
     deps:
     - path: data/interim/fp_sequence_embeddings/train
       hash: md5
@@ -623,14 +624,22 @@ stages:
       hash: md5
       md5: ec24722f9104f490133d870ba181817c
       size: 263571
+    - path: data/raw/yolo_fp_selection.json
+      hash: md5
+      md5: 03929694693c4f9ae39cdb72d15443c5
+      size: 93077
     - path: scripts/build_fp_yolo_dataset.py
       hash: md5
-      md5: 7017e8e7f6d9d2d9e1ca981b63f25e7c
-      size: 13137
+      md5: 230a44b71e20e3f5dbab67cd8c35897f
+      size: 13700
     - path: src/pyro_dataset/fp/selection.py
       hash: md5
       md5: e8b6b6673a571baeba4f94e18faeb98a
       size: 10121
+    - path: src/pyro_dataset/fp/stable.py
+      hash: md5
+      md5: 2c4b64384e5adafe99287e9ace126d3e
+      size: 2929
     outs:
     - path: data/processed/fp_yolo
       hash: md5
@@ -710,7 +719,8 @@ stages:
       --wf-data-dir data/raw/wildfire/data --fp-registry data/raw/fp/registry.json
       --fp-data-dir data/raw/fp/data --embeddings-dir data/interim/fp_sequence_embeddings
       --output-train-val data/processed/sequential_train_val --output-test data/processed/sequential_test
-      --test-lockfile data/raw/sequential_test_lock.json --random-seed 0
+      --test-lockfile data/raw/sequential_test_lock.json --fp-selection data/raw/sequential_fp_selection.json
+      --random-seed 0
     deps:
     - path: data/interim/fp_sequence_embeddings/train
       hash: md5
@@ -731,6 +741,10 @@ stages:
       hash: md5
       md5: 21aa98a16fa7191fbebb3d872e7224d3
       size: 1498972
+    - path: data/raw/sequential_fp_selection.json
+      hash: md5
+      md5: 577a05577084fbb5532586a874915998
+      size: 88043
     - path: data/raw/sequential_test_lock.json
       hash: md5
       md5: 755caaf0d261a460e72d8c743fc5b86f
@@ -746,8 +760,8 @@ stages:
       size: 481358
     - path: scripts/build_sequential_dataset.py
       hash: md5
-      md5: a950aad68eed89cd267fa098a062f056
-      size: 12660
+      md5: 008c27e81dca3d30a28429413c1bc75c
+      size: 13263
     - path: src/pyro_dataset/constants.py
       hash: md5
       md5: 385dd764a3296d1936a1e98f07454b64
@@ -760,6 +774,10 @@ stages:
       hash: md5
       md5: e8b6b6673a571baeba4f94e18faeb98a
       size: 10121
+    - path: src/pyro_dataset/fp/stable.py
+      hash: md5
+      md5: 2c4b64384e5adafe99287e9ace126d3e
+      size: 2929
     outs:
     - path: data/processed/sequential_test
       hash: md5

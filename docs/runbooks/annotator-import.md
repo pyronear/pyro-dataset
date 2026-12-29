@@ -35,6 +35,8 @@ dvc commit data/raw/wildfire data/raw/fp
 dvc repro compute_fp_embeddings
 uv run python scripts/freeze_test_selection.py
 dvc repro
+uv run python scripts/record_fp_selection.py
+dvc repro                      # takes the updated records in, same outputs
 # review, then commit the state files together (see step 9) and dvc push
 ```
 
@@ -329,6 +331,19 @@ dvc repro
 - The build summary must show `n_fp == n_wf` in train and val (50% FP); test
   shows every registered test FP.
 
+Then record which train/val false positives the datasets use:
+
+```bash
+uv run python scripts/record_fp_selection.py --dry-run   # then without --dry-run
+dvc repro                                                # same outputs
+```
+
+The next build starts from these picks (`sequential_fp_selection.json` and
+`yolo_fp_selection.json` in `data/raw/`) and clusters only to fill open slots.
+Expect about as many `+` as the quota grew and `-` as sequences left the pool.
+Hundreds of both mean the selection was re-rolled, as in every release up to
+v4.9.0, and models are no longer comparable with the previous release's.
+
 Note that a full `dvc repro` needs the export on disk (the materialise stage
 reads it); that is why step 0 pulls it.
 
@@ -343,6 +358,7 @@ git add data/raw/pyro-annotator/export.dvc \
         data/raw/pyro-annotator/recurring_objects.json \
         data/raw/wildfire.dvc data/raw/fp.dvc \
         data/raw/sequential_test_lock.json \
+        data/raw/sequential_fp_selection.json data/raw/yolo_fp_selection.json \
         dvc.lock
 git commit
 dvc push
